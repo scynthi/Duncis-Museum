@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FuncGodotFGDFile" format=3 uid="uid://cgrfr8djofjhl"]
+
+[ext_resource type="Script" uid="uid://ldg10ade8kjm" path="res://addons/func_godot/src/fgd/func_godot_fgd_file.gd" id="1_6p8j8"]
+[ext_resource type="Resource" uid="uid://crgpdahjaj" path="res://addons/func_godot/fgd/func_godot_fgd.tres" id="1_73us4"]
+
+[resource]
+script = ExtResource("1_6p8j8")
+fgd_name = "duncismuseum"
+base_fgd_files = Array[Resource]([ExtResource("1_73us4")])
+metadata/_custom_type_script = "uid://ldg10ade8kjm"
