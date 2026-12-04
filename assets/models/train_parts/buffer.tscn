@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dvub5hrg3x3fh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_16vr8"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="Buffer" type="Node3D" unique_id=1646505632]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=61893878]
+transform = Transform3D(1, 0, 0, 0, 1.7886631, 0, 0, 0, 1.8960993, 0, 0, 0)
+size = Vector3(0.11328125, 0.43652344, 0.78027344)
+material = SubResource("StandardMaterial3D_16vr8")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=951393033]
+transform = Transform3D(1, 0, 0, 0, 1.7886631, 0, 0, 0, 1.8960993, -0.8867376, 0, 0)
+size = Vector3(1.8405762, 0.14257813, 0.21777344)
+material = SubResource("StandardMaterial3D_16vr8")

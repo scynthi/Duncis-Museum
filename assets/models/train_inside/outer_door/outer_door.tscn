@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dwvxb1m3tq3jd"]
+
+[ext_resource type="Texture2D" uid="uid://83ny6l2kmjj8" path="res://assets/textures/custom/retkes_ablak.png" id="1_4cwqc"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u06wm"]
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4cwqc"]
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nukep"]
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0, 0, 0, 0.79607844)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6e6s"]
+next_pass = SubResource("StandardMaterial3D_nukep")
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("1_4cwqc")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_w6e6s")
+size = Vector2(2.84, 1.405)
+
+[node name="OuterDoor" type="CSGBox3D" unique_id=2093953468]
+size = Vector3(0.059, 3.185, 1.817)
+material = SubResource("StandardMaterial3D_u06wm")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1535022337]
+operation = 2
+size = Vector3(0.33422852, 2.7419434, 0.65527344)
+material = SubResource("StandardMaterial3D_4cwqc")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2070050569]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")

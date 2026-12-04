@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://d1idhvpsv0h3s"]
+
+[ext_resource type="Texture2D" uid="uid://83ny6l2kmjj8" path="res://assets/textures/custom/retkes_ablak.png" id="1_12w7a"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_82aup"]
+albedo_color = Color(0, 0.28235295, 0.54901963, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glmrn"]
+albedo_color = Color(0, 0.28235295, 0.54901963, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x2ql1"]
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("1_12w7a")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_w6e6s"]
+material = SubResource("StandardMaterial3D_x2ql1")
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kv3xr"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.2
+radial_segments = 9
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_12w7a"]
+albedo_color = Color(0, 0.81960785, 0, 1)
+
+[node name="InnerDoor" type="CSGBox3D" unique_id=859095396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.042120725, -0.2326746, 0)
+size = Vector3(0.15966797, 2.7196507, 1.887)
+material = SubResource("StandardMaterial3D_82aup")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1392182051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.011474609, 0.095214844)
+operation = 2
+size = Vector3(0.31860352, 2.4135742, 1.3398438)
+material = SubResource("StandardMaterial3D_glmrn")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CSGBox3D" unique_id=1451809075]
+transform = Transform3D(-5.644012e-08, -1, 0, 1.2911994, -4.371139e-08, 0, 0, 0, 0.77336514, 0, 0, 0)
+mesh = SubResource("PlaneMesh_w6e6s")
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=1299312707]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, -0.74775803)
+mesh = SubResource("CylinderMesh_kv3xr")
+material = SubResource("StandardMaterial3D_12w7a")

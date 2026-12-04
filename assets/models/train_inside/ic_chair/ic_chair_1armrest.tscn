@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://ctvap61ctlg4s"]
+
+[ext_resource type="Texture2D" uid="uid://ci8cww2lnvh1j" path="res://assets/textures/custom/ic_chair.png" id="1_8qv4i"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kv3xr"]
+albedo_texture = ExtResource("1_8qv4i")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2d34"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ioq5h"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6e6s"]
+albedo_texture = ExtResource("1_8qv4i")
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nukep"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yoklg"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="IcChair" type="Node3D" unique_id=2061312164]
+
+[node name="Body" type="CSGBox3D" parent="." unique_id=532828675]
+transform = Transform3D(0.98754233, -0.15735412, 0, 0.15735412, 0.98754233, 0, 0, 0, 1, -0.6265898, -0.056437954, 0)
+size = Vector3(0.16455078, 0.87760925, 0.77441406)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="UpperPart" type="CSGBox3D" parent="." unique_id=1625540227]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, -0.7281035, 0.6128958, 0.00067818165)
+size = Vector3(0.16455078, 0.2754364, 0.73046875)
+
+[node name="Label3D" type="Label3D" parent="UpperPart" unique_id=1794058438]
+transform = Transform3D(-4.3711378e-08, 0, 0.9999998, 0, 0.99999976, 0, -0.99999994, 0, -4.371139e-08, 0.09394598, 0, 0)
+modulate = Color(0, 0.41568628, 1, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "máv-start"
+font_size = 15
+
+[node name="Connection1" type="CSGBox3D" parent="UpperPart" unique_id=1986962391]
+transform = Transform3D(0.9999918, 0, 0, 0, 0.9999918, 0, 0, 0, 1, 0.0046997666, -0.13490516, -0.28186628)
+size = Vector3(0.04650879, 0.2754364, 0.048339844)
+material = SubResource("StandardMaterial3D_h2d34")
+
+[node name="Connection2" type="CSGBox3D" parent="UpperPart" unique_id=587474170]
+transform = Transform3D(0.99999166, 0, 0, 0, 0.99999166, 0, 0, 0, 1, 0.0046997666, -0.13490516, 0.28297946)
+size = Vector3(0.04650879, 0.2754364, 0.048339844)
+material = SubResource("StandardMaterial3D_ioq5h")
+
+[node name="LowerPart" type="CSGBox3D" parent="." unique_id=769228194]
+transform = Transform3D(-0.028624848, -0.99959016, 0, 0.99959016, -0.028624848, 0, 0, 0, 1, -0.23455004, -0.48429108, 0)
+size = Vector3(0.16455078, 0.7956543, 0.796875)
+material = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="LowerPart" unique_id=951485644]
+transform = Transform3D(1, 2.30968e-07, 0, -2.30968e-07, 1, 0, 0, 0, 1, -0.25878903, -1.4901161e-08, 0)
+size = Vector3(0.48242188, 0.13867188, 0.14453125)
+material = SubResource("StandardMaterial3D_nukep")
+
+[node name="ArmRests" type="Node3D" parent="." unique_id=1132955867]
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="ArmRests" unique_id=133111539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29452515, -0.11932325, -0.38150185)
+size = Vector3(0.743103, 0.095214844, 0.091796875)
+material = SubResource("StandardMaterial3D_yoklg")

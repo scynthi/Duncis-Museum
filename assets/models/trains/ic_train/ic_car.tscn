@@ -1,0 +1,1133 @@
+[gd_scene format=3 uid="uid://xetso1o500ff"]
+
+[ext_resource type="Texture2D" uid="uid://83ny6l2kmjj8" path="res://assets/textures/custom/retkes_ablak.png" id="1_4rcnn"]
+[ext_resource type="PackedScene" uid="uid://dvp7tk3vrfa46" path="res://assets/models/train_inside/ic_chair/ic_chair.tscn" id="1_8gntu"]
+[ext_resource type="PackedScene" uid="uid://ctvap61ctlg4s" path="res://assets/models/train_inside/ic_chair/ic_chair_1armrest.tscn" id="2_4rcnn"]
+[ext_resource type="PackedScene" uid="uid://csk6wwvf0foho" path="res://assets/models/train_inside/luggage_holder/luggage_holder.tscn" id="2_82aup"]
+[ext_resource type="PackedScene" uid="uid://d1idhvpsv0h3s" path="res://assets/models/train_inside/inner_door/inner_door.tscn" id="5_atr3w"]
+[ext_resource type="PackedScene" uid="uid://dwvxb1m3tq3jd" path="res://assets/models/train_inside/outer_door/outer_door.tscn" id="6_kjsol"]
+[ext_resource type="PackedScene" uid="uid://bcvymmnl7fb6h" path="res://assets/models/train_inside/simple_display/simple_display.tscn" id="7_k22lo"]
+[ext_resource type="PackedScene" uid="uid://ch7pbh8nce686" path="res://assets/models/trains/ic_train/ic_train_second_outside.tscn" id="8_hi40d"]
+[ext_resource type="PackedScene" uid="uid://dh0hw6h7kfbag" path="res://assets/models/trains/ic_train/ic_train_first_outside.tscn" id="9_ennxb"]
+[ext_resource type="PackedScene" uid="uid://857aw5v2f35u" path="res://assets/models/trains/ic_train/locomotive.tscn" id="10_lyk6d"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_82aup"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_atr3w"]
+sky_material = SubResource("ProceduralSkyMaterial_82aup")
+
+[sub_resource type="Environment" id="Environment_kjsol"]
+background_mode = 2
+sky = SubResource("Sky_atr3w")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lyk6d"]
+transparency = 1
+albedo_color = Color(0, 0, 0, 1)
+albedo_texture = ExtResource("1_4rcnn")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ennxb"]
+next_pass = SubResource("StandardMaterial3D_lyk6d")
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kjsol"]
+albedo_color = Color(0.5890956, 0.58909565, 0.5890954, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_82aup"]
+albedo_texture = ExtResource("1_4rcnn")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hi40d"]
+albedo_color = Color(0.2, 0.2, 0.2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_atr3w"]
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("1_4rcnn")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_atr3w")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1itna"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_lyk6d"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_68hw2"]
+resource_local_to_scene = true
+shading_mode = 0
+albedo_texture = SubResource("ViewportTexture_lyk6d")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_4spkl"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bauen"]
+resource_local_to_scene = true
+shading_mode = 0
+albedo_texture = SubResource("ViewportTexture_4spkl")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_jiatf"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jhbf6"]
+resource_local_to_scene = true
+shading_mode = 0
+albedo_texture = SubResource("ViewportTexture_jiatf")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_coxqw"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ix32j"]
+resource_local_to_scene = true
+shading_mode = 0
+albedo_texture = SubResource("ViewportTexture_coxqw")
+
+[node name="IcCar" type="Node3D" unique_id=1925078070]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2027546104]
+environment = SubResource("Environment_kjsol")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=147017139]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+visible = false
+shadow_enabled = true
+
+[node name="Body" type="Node3D" parent="." unique_id=839658825]
+
+[node name="Floor" type="CSGBox3D" parent="Body" unique_id=78467423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0722656, 0, 0.49560547)
+use_collision = true
+size = Vector3(41.71875, 1, 5.013672)
+material = SubResource("StandardMaterial3D_ennxb")
+
+[node name="Right" type="CSGBox3D" parent="Body" unique_id=581183420]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.072, 2.5946045, 2.8612545)
+size = Vector3(41.71875, 0.2965088, 5.069)
+material = SubResource("StandardMaterial3D_kjsol")
+
+[node name="Windows" type="CSGBox3D" parent="Body/Right" unique_id=1276171602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24229956, 2.3980794, -0.27062058)
+operation = 2
+
+[node name="Window" type="CSGBox3D" parent="Body/Right/Windows" unique_id=359197999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, -2.3633208, 0.35599947)
+material_override = SubResource("StandardMaterial3D_82aup")
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window" unique_id=531335541]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window2" type="CSGBox3D" parent="Body/Right/Windows" unique_id=1304471924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.699999, -2.3172011, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window2" unique_id=1086546571]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window3" type="CSGBox3D" parent="Body/Right/Windows" unique_id=2113461817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.4, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window3" unique_id=1340310937]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window4" type="CSGBox3D" parent="Body/Right/Windows" unique_id=538484881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window4" unique_id=428319027]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window5" type="CSGBox3D" parent="Body/Right/Windows" unique_id=368467200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.359996, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window5" unique_id=1763329670]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window6" type="CSGBox3D" parent="Body/Right/Windows" unique_id=2126821368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7254491, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window6" unique_id=405958753]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window7" type="CSGBox3D" parent="Body/Right/Windows" unique_id=1267747144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.575, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window7" unique_id=1046658805]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window8" type="CSGBox3D" parent="Body/Right/Windows" unique_id=1304716366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.307712, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window8" unique_id=598299685]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window9" type="CSGBox3D" parent="Body/Right/Windows" unique_id=1300218328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9295216, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window9" unique_id=2042122405]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window10" type="CSGBox3D" parent="Body/Right/Windows" unique_id=1228221176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.23, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window10" unique_id=1577957041]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window11" type="CSGBox3D" parent="Body/Right/Windows" unique_id=259573518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.971418, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window11" unique_id=416628020]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window12" type="CSGBox3D" parent="Body/Right/Windows" unique_id=922960967]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.535944, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Right/Windows/Window12" unique_id=1410377238]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Luggage" type="Node3D" parent="Body/Right" unique_id=67532261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.349928, -7.1525574e-07, 1.2607541)
+
+[node name="LuggageHolder" parent="Body/Right/Luggage" unique_id=398937628 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 0.7414589, 0.50411606, 0.07247019)
+
+[node name="LuggageHolder2" parent="Body/Right/Luggage" unique_id=1117610031 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 2.731039, 0.50411606, 0.07247043)
+
+[node name="LuggageHolder3" parent="Body/Right/Luggage" unique_id=1400926680 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 4.6995726, 0.50411606, 0.072470665)
+
+[node name="LuggageHolder4" parent="Body/Right/Luggage" unique_id=1959101690 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 6.664692, 0.50411606, 0.0724709)
+
+[node name="LuggageHolder5" parent="Body/Right/Luggage" unique_id=884987122 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 8.653572, 0.50411606, 0.07247114)
+
+[node name="LuggageHolder6" parent="Body/Right/Luggage" unique_id=2103887685 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 10.60088, 0.50411606, 0.07247043)
+
+[node name="LuggageHolder7" parent="Body/Right/Luggage" unique_id=1357462927 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 12.59046, 0.50411606, 0.072470665)
+
+[node name="LuggageHolder8" parent="Body/Right/Luggage" unique_id=848496630 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 14.558993, 0.50411606, 0.0724709)
+
+[node name="LuggageHolder9" parent="Body/Right/Luggage" unique_id=1258924992 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 16.524113, 0.50411606, 0.07247114)
+
+[node name="LuggageHolder10" parent="Body/Right/Luggage" unique_id=1493914853 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 18.512993, 0.50411606, 0.07247138)
+
+[node name="LuggageHolder11" parent="Body/Right/Luggage" unique_id=26577618 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 20.541374, 0.50411606, 0.072470665)
+
+[node name="LuggageHolder12" parent="Body/Right/Luggage" unique_id=1058722351 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 22.530952, 0.50411606, 0.0724709)
+
+[node name="LuggageHolder13" parent="Body/Right/Luggage" unique_id=480705842 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 24.499487, 0.50411606, 0.07247114)
+
+[node name="LuggageHolder14" parent="Body/Right/Luggage" unique_id=520463676 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 26.464607, 0.50411606, 0.07247138)
+
+[node name="LuggageHolder15" parent="Body/Right/Luggage" unique_id=6685071 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 28.453487, 0.50411606, 0.07247162)
+
+[node name="LightHider" type="CSGBox3D" parent="Body/Right" unique_id=1324537076]
+transform = Transform3D(1, 0, 0, 0, 0.9209744, -0.389623, 0, 0.389623, 0.9209744, -0.452, 0.831, 2.069)
+size = Vector3(30.801, 1.094, 0.043)
+material = SubResource("StandardMaterial3D_1itna")
+
+[node name="Lights" type="Node3D" parent="Body/Right" unique_id=459154118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.3841858e-07, -0.69406044)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Body/Right/Lights" unique_id=2134105360]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 13.593447, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1081881545]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 11.734783, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="Body/Right/Lights" unique_id=783404286]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 9.816776, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1453585658]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 7.608458, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="Body/Right/Lights" unique_id=789740242]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 5.8046575, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="Body/Right/Lights" unique_id=449044740]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 3.6984253, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="Body/Right/Lights" unique_id=145577198]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 1.7874842, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D8" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1107078919]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -0.3524413, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D9" type="SpotLight3D" parent="Body/Right/Lights" unique_id=188204357]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -2.1924822, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D10" type="SpotLight3D" parent="Body/Right/Lights" unique_id=2064077318]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -4.170412, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D11" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1582438489]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -6.003412, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D12" type="SpotLight3D" parent="Body/Right/Lights" unique_id=854119110]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -8.03368, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D13" type="SpotLight3D" parent="Body/Right/Lights" unique_id=883562646]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -10.001947, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D14" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1563682196]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -12.03113, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D15" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1279499757]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -13.884962, 0, 2.45387)
+light_energy = 1.408
+
+[node name="Left" type="CSGBox3D" parent="Body" unique_id=1842100182]
+transform = Transform3D(-1, -8.742278e-08, -3.821371e-15, 0, -4.371139e-08, 1, -8.742278e-08, 1, 4.371139e-08, -1.072, 2.635437, -1.8970921)
+size = Vector3(41.71875, 0.2965088, 5.069)
+material = SubResource("StandardMaterial3D_kjsol")
+
+[node name="Windows" type="CSGBox3D" parent="Body/Left" unique_id=1900225062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2422995, 2.3980794, -0.27062082)
+operation = 2
+
+[node name="Window" type="CSGBox3D" parent="Body/Left/Windows" unique_id=1881236893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, -2.3633208, 0.35599947)
+material_override = SubResource("StandardMaterial3D_82aup")
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window" unique_id=88833831]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window2" type="CSGBox3D" parent="Body/Left/Windows" unique_id=294135307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.699999, -2.3172011, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window2" unique_id=839802574]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window3" type="CSGBox3D" parent="Body/Left/Windows" unique_id=357380475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.4, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window3" unique_id=777728858]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window4" type="CSGBox3D" parent="Body/Left/Windows" unique_id=632613162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window4" unique_id=58435169]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window5" type="CSGBox3D" parent="Body/Left/Windows" unique_id=1060852386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.359996, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window5" unique_id=727126621]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window6" type="CSGBox3D" parent="Body/Left/Windows" unique_id=1757782329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7254491, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window6" unique_id=12041515]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window7" type="CSGBox3D" parent="Body/Left/Windows" unique_id=1263251566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.575, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window7" unique_id=1414904386]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window8" type="CSGBox3D" parent="Body/Left/Windows" unique_id=1176596423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.307712, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window8" unique_id=160683861]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window9" type="CSGBox3D" parent="Body/Left/Windows" unique_id=1064442197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9295216, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window9" unique_id=1083959539]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window10" type="CSGBox3D" parent="Body/Left/Windows" unique_id=1280010571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.23, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window10" unique_id=1336053371]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window11" type="CSGBox3D" parent="Body/Left/Windows" unique_id=824911164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.971418, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window11" unique_id=535506750]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window12" type="CSGBox3D" parent="Body/Left/Windows" unique_id=1280483665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.535944, -2.3458333, 0.35599947)
+size = Vector3(1.9589844, 0.4609375, 1.7128906)
+material = SubResource("StandardMaterial3D_hi40d")
+
+[node name="Dirty" type="MeshInstance3D" parent="Body/Left/Windows/Window12" unique_id=731730603]
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Luggage" type="Node3D" parent="Body/Left" unique_id=1895084234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.349928, -7.1525574e-07, 1.2607541)
+
+[node name="LuggageHolder" parent="Body/Left/Luggage" unique_id=91548363 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 0.7414589, 0.50411606, 0.07247019)
+
+[node name="LuggageHolder2" parent="Body/Left/Luggage" unique_id=827170249 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 2.731039, 0.50411606, 0.07247043)
+
+[node name="LuggageHolder3" parent="Body/Left/Luggage" unique_id=629354922 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 4.6995726, 0.50411606, 0.072470665)
+
+[node name="LuggageHolder4" parent="Body/Left/Luggage" unique_id=1361928521 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 6.664692, 0.50411606, 0.0724709)
+
+[node name="LuggageHolder5" parent="Body/Left/Luggage" unique_id=1795275759 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 8.653572, 0.50411606, 0.07247114)
+
+[node name="LuggageHolder6" parent="Body/Left/Luggage" unique_id=1249787806 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 10.60088, 0.50411606, 0.07247043)
+
+[node name="LuggageHolder7" parent="Body/Left/Luggage" unique_id=428023778 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 12.59046, 0.50411606, 0.072470665)
+
+[node name="LuggageHolder8" parent="Body/Left/Luggage" unique_id=262625036 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 14.558993, 0.50411606, 0.0724709)
+
+[node name="LuggageHolder9" parent="Body/Left/Luggage" unique_id=133522652 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 16.524113, 0.50411606, 0.07247114)
+
+[node name="LuggageHolder10" parent="Body/Left/Luggage" unique_id=1269208492 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 18.512993, 0.50411606, 0.07247138)
+
+[node name="LuggageHolder11" parent="Body/Left/Luggage" unique_id=1435067975 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 20.541374, 0.50411606, 0.072470665)
+
+[node name="LuggageHolder12" parent="Body/Left/Luggage" unique_id=339051998 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 22.530952, 0.50411606, 0.0724709)
+
+[node name="LuggageHolder13" parent="Body/Left/Luggage" unique_id=2112596651 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 24.499487, 0.50411606, 0.07247114)
+
+[node name="LuggageHolder14" parent="Body/Left/Luggage" unique_id=176565514 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 26.464607, 0.50411606, 0.07247138)
+
+[node name="LuggageHolder15" parent="Body/Left/Luggage" unique_id=413828959 instance=ExtResource("2_82aup")]
+transform = Transform3D(-1, 2.6054018e-15, 8.742278e-08, 8.742278e-08, -1.3909066e-08, 1, 3.821371e-15, 1, 1.3909066e-08, 28.453487, 0.50411606, 0.07247162)
+
+[node name="LightHider" type="CSGBox3D" parent="Body/Left" unique_id=1481289486]
+transform = Transform3D(1, 0, 0, 0, 0.9209744, -0.389623, 0, 0.389623, 0.9209744, 0.45117164, 0.46809614, 1.9151268)
+size = Vector3(30.796387, 1.0940962, 0.043)
+material = SubResource("StandardMaterial3D_1itna")
+
+[node name="Lights2" type="Node3D" parent="Body/Left" unique_id=402445141]
+transform = Transform3D(1, 7.1054274e-15, 2.1175824e-22, -7.1054274e-15, 0.9999999, -1.39090695e-08, 3.5527128e-15, 1.39090695e-08, 0.9999999, 1.1920929e-07, -0.28140926, -0.73489344)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=197027570]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 13.593447, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1746654644]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 11.734783, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1637706113]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 9.816776, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=663925893]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 7.608458, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=869951412]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 5.8046575, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1323543071]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 3.6984253, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1788617899]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 1.7874842, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D8" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=865586612]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -0.3524413, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D9" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1484861827]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -2.1924822, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D10" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=11019782]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -4.170412, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D11" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1352950093]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -6.003412, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D12" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=628797672]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -8.03368, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D13" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=804980996]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -10.001947, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D14" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=857011410]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -12.03113, 0, 2.45387)
+light_energy = 1.408
+
+[node name="SpotLight3D15" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1160207105]
+transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -13.884962, 0, 2.45387)
+light_energy = 1.408
+
+[node name="Roof" type="Node3D" parent="Body" unique_id=1078231943]
+
+[node name="Middle" type="CSGBox3D" parent="Body/Roof" unique_id=2068242104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.048584, 5.6990333, 0.43597436)
+size = Vector3(41.76123, 0.18469238, 1.8118896)
+
+[node name="Right" type="CSGBox3D" parent="Body/Roof" unique_id=925586294]
+transform = Transform3D(1, 0, 0, 0, 0.9237222, -0.38306326, 0, 0.38306326, 0.9237222, -1.048584, 5.3538575, 2.0592663)
+size = Vector3(41.76123, 0.18469238, 1.9471436)
+
+[node name="Left" type="CSGBox3D" parent="Body/Roof" unique_id=126162242]
+transform = Transform3D(-1, -3.3455255e-08, -8.076812e-08, 0, 0.9238796, -0.38268352, 8.742278e-08, -0.38268352, -0.9238796, -1.048584, 5.3637433, -1.1270216)
+size = Vector3(41.76123, 0.18469238, 1.9471436)
+
+[node name="Inside" type="Node3D" parent="." unique_id=1872571389]
+
+[node name="Seats" type="Node3D" parent="Inside" unique_id=1694473091]
+
+[node name="Right" type="Node3D" parent="Inside/Seats" unique_id=157635862]
+
+[node name="ChairRow" type="Node3D" parent="Inside/Seats/Right" unique_id=2057460429]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.9850855, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow" unique_id=2061312164 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow" unique_id=1226190493 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow2" type="Node3D" parent="Inside/Seats/Right" unique_id=1608907467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.908404, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow2" unique_id=2111189859 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow2" unique_id=177556936 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup" type="Node3D" parent="Inside/Seats/Right" unique_id=1803002977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.702917, 0, 0)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/Right/FourSeatGroup" unique_id=1092294238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/FourSeatGroup/ChairRow3" unique_id=653640901 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/FourSeatGroup/ChairRow3" unique_id=460796014 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/Right/FourSeatGroup" unique_id=1284473106]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/FourSeatGroup/ChairRow4" unique_id=2018146806 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/FourSeatGroup/ChairRow4" unique_id=1439759803 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow5" type="Node3D" parent="Inside/Seats/Right" unique_id=1350420010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.559047, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow5" unique_id=354884435 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow5" unique_id=1009829571 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow6" type="Node3D" parent="Inside/Seats/Right" unique_id=734109601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.486603, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow6" unique_id=463873989 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow6" unique_id=80189263 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow7" type="Node3D" parent="Inside/Seats/Right" unique_id=247284011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.412121, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow7" unique_id=2006491007 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow7" unique_id=676814878 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow8" type="Node3D" parent="Inside/Seats/Right" unique_id=1738473080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.287828, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow8" unique_id=942568537 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow8" unique_id=1435082344 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup2" type="Node3D" parent="Inside/Seats/Right" unique_id=1103367442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.076508, 0, 0)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/Right/FourSeatGroup2" unique_id=1302845428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/FourSeatGroup2/ChairRow3" unique_id=1210230791 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/FourSeatGroup2/ChairRow3" unique_id=1267820578 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/Right/FourSeatGroup2" unique_id=1480865224]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/FourSeatGroup2/ChairRow4" unique_id=313374457 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/FourSeatGroup2/ChairRow4" unique_id=1368277119 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow9" type="Node3D" parent="Inside/Seats/Right" unique_id=496706439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9446585, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow9" unique_id=2064997000 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow9" unique_id=1794664220 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow10" type="Node3D" parent="Inside/Seats/Right" unique_id=1558508905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8722146, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow10" unique_id=510513420 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow10" unique_id=349097397 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow11" type="Node3D" parent="Inside/Seats/Right" unique_id=1863668610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7977326, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow11" unique_id=1419485985 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow11" unique_id=2132306746 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow12" type="Node3D" parent="Inside/Seats/Right" unique_id=722924550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.37949824, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow12" unique_id=1618471257 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow12" unique_id=1401037611 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup3" type="Node3D" parent="Inside/Seats/Right" unique_id=2056519594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5455871, 0, 0)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/Right/FourSeatGroup3" unique_id=1776027117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/FourSeatGroup3/ChairRow3" unique_id=1040463155 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/FourSeatGroup3/ChairRow3" unique_id=1248370539 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/Right/FourSeatGroup3" unique_id=772886574]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/FourSeatGroup3/ChairRow4" unique_id=155018924 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/FourSeatGroup3/ChairRow4" unique_id=1112389491 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow14" type="Node3D" parent="Inside/Seats/Right" unique_id=450956992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.677437, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow14" unique_id=755207478 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow14" unique_id=337308605 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow15" type="Node3D" parent="Inside/Seats/Right" unique_id=1112197582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.749881, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow15" unique_id=100194481 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow15" unique_id=833099545 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow16" type="Node3D" parent="Inside/Seats/Right" unique_id=648050396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.8243628, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow16" unique_id=882459201 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow16" unique_id=2013730886 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow17" type="Node3D" parent="Inside/Seats/Right" unique_id=2058170771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.001594, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow17" unique_id=768363410 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow17" unique_id=674581221 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup4" type="Node3D" parent="Inside/Seats/Right" unique_id=690769504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.206708, 0, 0)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/Right/FourSeatGroup4" unique_id=105865256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/FourSeatGroup4/ChairRow3" unique_id=1330141526 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/FourSeatGroup4/ChairRow3" unique_id=1350355278 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/Right/FourSeatGroup4" unique_id=814764445]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/FourSeatGroup4/ChairRow4" unique_id=1736994972 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/FourSeatGroup4/ChairRow4" unique_id=761704745 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow18" type="Node3D" parent="Inside/Seats/Right" unique_id=1701487390]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.720662, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow18" unique_id=1853485455 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow18" unique_id=2084603982 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow19" type="Node3D" parent="Inside/Seats/Right" unique_id=1884279623]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 12.874739, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Right/ChairRow19" unique_id=1026454531 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Right/ChairRow19" unique_id=540071277 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="Left" type="Node3D" parent="Inside/Seats" unique_id=1582463677]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2, 0, 0.9467229)
+
+[node name="ChairRow2" type="Node3D" parent="Inside/Seats/Left" unique_id=251709071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.908404, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow2" unique_id=1073163134 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow2" unique_id=1766743562 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup" type="Node3D" parent="Inside/Seats/Left" unique_id=1112826578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.702917, 0, 0)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/Left/FourSeatGroup" unique_id=1808906750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/FourSeatGroup/ChairRow3" unique_id=301207854 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/FourSeatGroup/ChairRow3" unique_id=2008180038 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/Left/FourSeatGroup" unique_id=1336084035]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/FourSeatGroup/ChairRow4" unique_id=2083341823 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/FourSeatGroup/ChairRow4" unique_id=848422767 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow5" type="Node3D" parent="Inside/Seats/Left" unique_id=877636696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.559047, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow5" unique_id=722303058 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow5" unique_id=1397563763 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow6" type="Node3D" parent="Inside/Seats/Left" unique_id=1824530219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.486603, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow6" unique_id=1675262134 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow6" unique_id=285495301 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow7" type="Node3D" parent="Inside/Seats/Left" unique_id=1794502704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.412121, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow7" unique_id=721344798 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow7" unique_id=25715756 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow8" type="Node3D" parent="Inside/Seats/Left" unique_id=1650390495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.287828, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow8" unique_id=1344398052 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow8" unique_id=341773405 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup2" type="Node3D" parent="Inside/Seats/Left" unique_id=719664605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.076508, 0, 0)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/Left/FourSeatGroup2" unique_id=1081163482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/FourSeatGroup2/ChairRow3" unique_id=299019817 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/FourSeatGroup2/ChairRow3" unique_id=501949259 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/Left/FourSeatGroup2" unique_id=688978378]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/FourSeatGroup2/ChairRow4" unique_id=1306726175 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/FourSeatGroup2/ChairRow4" unique_id=1537859490 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow9" type="Node3D" parent="Inside/Seats/Left" unique_id=1537474311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9446585, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow9" unique_id=1580128525 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow9" unique_id=1435137382 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow10" type="Node3D" parent="Inside/Seats/Left" unique_id=951926931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8722146, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow10" unique_id=289951206 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow10" unique_id=1465277821 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow11" type="Node3D" parent="Inside/Seats/Left" unique_id=1530645898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7977326, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow11" unique_id=1535413868 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow11" unique_id=1758179281 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow12" type="Node3D" parent="Inside/Seats/Left" unique_id=872606047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.37949824, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow12" unique_id=2109523933 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow12" unique_id=158516327 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow13" type="Node3D" parent="Inside/Seats/Left" unique_id=1870428170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4539802, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow13" unique_id=173132174 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow13" unique_id=932698854 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup3" type="Node3D" parent="Inside/Seats/Left" unique_id=863552879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6334186, 0, 0)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/Left/FourSeatGroup3" unique_id=1210893022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/FourSeatGroup3/ChairRow3" unique_id=104363628 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/FourSeatGroup3/ChairRow3" unique_id=2039501482 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/Left/FourSeatGroup3" unique_id=1401780254]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/FourSeatGroup3/ChairRow4" unique_id=715319898 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/FourSeatGroup3/ChairRow4" unique_id=1191072546 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow14" type="Node3D" parent="Inside/Seats/Left" unique_id=2014425800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7652683, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow14" unique_id=1817273256 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow14" unique_id=944421172 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow15" type="Node3D" parent="Inside/Seats/Left" unique_id=1932479397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.8377123, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow15" unique_id=1256087018 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow15" unique_id=792025346 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow16" type="Node3D" parent="Inside/Seats/Left" unique_id=1642824055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9121943, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow16" unique_id=1733766958 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow16" unique_id=1898231237 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow17" type="Node3D" parent="Inside/Seats/Left" unique_id=1632274243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.089425, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow17" unique_id=756873336 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow17" unique_id=540477658 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup4" type="Node3D" parent="Inside/Seats/Left" unique_id=1594762711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.294539, 0, 0)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/Left/FourSeatGroup4" unique_id=824733761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/FourSeatGroup4/ChairRow3" unique_id=484918512 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/FourSeatGroup4/ChairRow3" unique_id=352309035 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/Left/FourSeatGroup4" unique_id=208149602]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/FourSeatGroup4/ChairRow4" unique_id=911493971 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/FourSeatGroup4/ChairRow4" unique_id=65501681 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow18" type="Node3D" parent="Inside/Seats/Left" unique_id=1965439831]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 12.808494, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow18" unique_id=597172005 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow18" unique_id=1333970798 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow19" type="Node3D" parent="Inside/Seats/Left" unique_id=1353470278]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 13.96257, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/Left/ChairRow19" unique_id=1158207582 instance=ExtResource("1_8gntu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow19" unique_id=351863284 instance=ExtResource("2_4rcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="Camera3D" type="Camera3D" parent="Inside" unique_id=166650841]
+transform = Transform3D(-0.6699174, 0, -0.7424357, 0, 1, 0, 0.7424357, 0, -0.6699174, -6.5566854, 2.3294935, 2.1373932)
+
+[node name="InnerWall" type="CSGBox3D" parent="Inside" unique_id=1787125800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.270888, 2.6320858, 0.42248535)
+size = Vector3(0.23925781, 6.2641716, 4.76416)
+
+[node name="DoorHole" type="CSGBox3D" parent="Inside/InnerWall" unique_id=1999789300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0925293, 0)
+operation = 2
+size = Vector3(1, 3.1850586, 1.8869629)
+
+[node name="InnerDoor" parent="Inside/InnerWall" unique_id=859095396 instance=ExtResource("5_atr3w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017000198, -0.88979745, 0)
+
+[node name="InnerWall2" type="CSGBox3D" parent="Inside" unique_id=250374330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.00727, 2.6389523, 0.42248535)
+size = Vector3(0.20410156, 6.2779045, 4.76416)
+
+[node name="DoorHole" type="CSGBox3D" parent="Inside/InnerWall2" unique_id=179302349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0925293, 0)
+operation = 2
+size = Vector3(1, 3.1850586, 1.8869629)
+
+[node name="InnerDoor" parent="Inside/InnerWall2" unique_id=1227958669 instance=ExtResource("5_atr3w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007, -1, 0)
+
+[node name="OuterWall" type="CSGBox3D" parent="Inside" unique_id=897021681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.68671, 2.6372433, 0.42248535)
+size = Vector3(0.16796875, 6.2744865, 4.76416)
+
+[node name="DoorHole" type="CSGBox3D" parent="Inside/OuterWall" unique_id=1209087647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0925293, 0.05609131)
+operation = 2
+size = Vector3(1, 3.1850586, 3.5203857)
+
+[node name="OuterDoor3" parent="Inside/OuterWall" unique_id=2093953468 instance=ExtResource("6_kjsol")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16184616, -0.7528765, 0.9447167)
+
+[node name="OuterDoor4" parent="Inside/OuterWall" unique_id=1837085550 instance=ExtResource("6_kjsol")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16184616, -0.7528765, -0.86118793)
+
+[node name="OuterWall2" type="CSGBox3D" parent="Inside" unique_id=361954511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.835392, 2.6450071, 0.42248535)
+size = Vector3(0.16796875, 6.2900143, 4.76416)
+
+[node name="DoorHole" type="CSGBox3D" parent="Inside/OuterWall2" unique_id=551530228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0925293, 0.035583496)
+operation = 2
+size = Vector3(1, 3.1850586, 3.5614014)
+
+[node name="OuterDoor" parent="Inside/OuterWall2" unique_id=380587724 instance=ExtResource("6_kjsol")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.69894624, 0.9447167)
+
+[node name="OuterDoor2" parent="Inside/OuterWall2" unique_id=1176979383 instance=ExtResource("6_kjsol")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.69894624, -0.86118793)
+
+[node name="Display" type="Node3D" parent="Inside" unique_id=570696416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.1102324, 0.43849802)
+
+[node name="SimpleDisplay" parent="Inside/Display" unique_id=1311268897 instance=ExtResource("7_k22lo")]
+transform = Transform3D(-0.96213466, -0.2725746, 8.4112486e-08, -0.2725746, 0.96213466, 2.3829228e-08, -8.742278e-08, 0, -1, 14.002678, 0, 0)
+
+[node name="MeshInstance3D" parent="Inside/Display/SimpleDisplay" index="1" unique_id=408387628]
+surface_material_override/0 = SubResource("StandardMaterial3D_68hw2")
+
+[node name="SimpleDisplay2" parent="Inside/Display" unique_id=1162048358 instance=ExtResource("7_k22lo")]
+transform = Transform3D(-0.96213466, -0.2725746, 8.4112486e-08, -0.2725746, 0.96213466, 2.3829228e-08, -8.742278e-08, 0, -1, -0.30679417, 0, 0)
+
+[node name="CSGBox3D" parent="Inside/Display/SimpleDisplay2" index="0" unique_id=2051497835]
+transform = Transform3D(1, 0, 0, 1.5529405e-22, 1, 0, 0, -1.7763568e-15, 1, -0.13820958, -0.027595997, 2.9802322e-08)
+
+[node name="MeshInstance3D" parent="Inside/Display/SimpleDisplay2" index="1" unique_id=408387628]
+surface_material_override/0 = SubResource("StandardMaterial3D_bauen")
+
+[node name="SimpleDisplay3" parent="Inside/Display" unique_id=1967970212 instance=ExtResource("7_k22lo")]
+transform = Transform3D(0.96213466, 0.2725746, -1.7153526e-07, -0.2725746, 0.96213466, 2.382923e-08, 1.7153526e-07, 2.3829225e-08, 1, 0.21245056, 0, 0)
+
+[node name="MeshInstance3D" parent="Inside/Display/SimpleDisplay3" index="1" unique_id=408387628]
+surface_material_override/0 = SubResource("StandardMaterial3D_jhbf6")
+
+[node name="SimpleDisplay4" parent="Inside/Display" unique_id=821565799 instance=ExtResource("7_k22lo")]
+transform = Transform3D(0.96213466, 0.2725746, -1.7153526e-07, -0.2725746, 0.96213466, 2.382923e-08, 1.7153526e-07, 2.3829225e-08, 1, -16.738447, 0, 0)
+
+[node name="MeshInstance3D" parent="Inside/Display/SimpleDisplay4" index="1" unique_id=408387628]
+surface_material_override/0 = SubResource("StandardMaterial3D_ix32j")
+
+[node name="IcTrainOnlyOutside" parent="." unique_id=440518592 instance=ExtResource("8_hi40d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 190.73055, 2.3211432, 44.04299)
+
+[node name="IcTrainOnlyOutside2" parent="." unique_id=1297895820 instance=ExtResource("8_hi40d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.631, 2.3211432, 44.04299)
+
+[node name="IcTrainOnlyOutside3" parent="." unique_id=227893859 instance=ExtResource("8_hi40d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 104.50727, 2.3211432, 44.04299)
+
+[node name="IcTrainOnlyOutside4" parent="." unique_id=804216338 instance=ExtResource("9_ennxb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.51946, 2.321, 44.04309)
+
+[node name="Locomotive" parent="." unique_id=813658290 instance=ExtResource("10_lyk6d")]
+transform = Transform3D(-1, 0, 1.1920929e-07, 0, 1, 0, -1.1920929e-07, 0, -1, 24.310326, 1.8900094, 44.07718)
+
+[editable path="Inside/Display/SimpleDisplay"]
+[editable path="Inside/Display/SimpleDisplay2"]
+[editable path="Inside/Display/SimpleDisplay3"]
+[editable path="Inside/Display/SimpleDisplay4"]

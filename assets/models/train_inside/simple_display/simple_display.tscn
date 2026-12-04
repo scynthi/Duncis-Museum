@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://bcvymmnl7fb6h"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2hrh0"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kx5xv"]
+resource_local_to_scene = true
+shading_mode = 0
+
+[sub_resource type="QuadMesh" id="QuadMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_kx5xv")
+size = Vector2(1.46, 0.885)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kv3xr"]
+font_size = 185
+
+[node name="SimpleDisplay" type="Node3D" unique_id=1311268897]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=2051497835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0408023, 0, 0)
+size = Vector3(0.07714844, 1, 1.7)
+material = SubResource("StandardMaterial3D_2hrh0")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=408387628]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("QuadMesh_kv3xr")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1756595358]
+size = Vector2i(1819, 1090)
+
+[node name="Control" type="Control" parent="SubViewport" unique_id=688679886]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="SubViewport/Control" unique_id=41146625]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.5921569, 1, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="SubViewport/Control" unique_id=1099608577]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 987.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="SubViewport/Control" unique_id=1295135090]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="SubViewport/Control/CenterContainer" unique_id=958329614]
+layout_mode = 2
+text = "MÁV-CSOPORT"
+label_settings = SubResource("LabelSettings_kv3xr")
+horizontal_alignment = 1
+vertical_alignment = 1

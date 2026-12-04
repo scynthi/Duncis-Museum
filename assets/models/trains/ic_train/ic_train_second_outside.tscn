@@ -1,0 +1,496 @@
+[gd_scene format=3 uid="uid://ch7pbh8nce686"]
+
+[ext_resource type="Texture2D" uid="uid://cuvdiyj7smkg0" path="res://assets/textures/custom/ic_vagon_2osztaly.png" id="1_dbgam"]
+[ext_resource type="Texture2D" uid="uid://83ny6l2kmjj8" path="res://assets/textures/custom/retkes_ablak.png" id="2_gobsp"]
+[ext_resource type="PackedScene" uid="uid://cqmdpnpqpsdj7" path="res://assets/models/train_parts/wheels.tscn" id="2_k3jno"]
+[ext_resource type="PackedScene" uid="uid://dvp7tk3vrfa46" path="res://assets/models/train_inside/ic_chair/ic_chair.tscn" id="3_g12xv"]
+[ext_resource type="PackedScene" uid="uid://dvub5hrg3x3fh" path="res://assets/models/train_parts/buffer.tscn" id="3_tbcss"]
+[ext_resource type="PackedScene" uid="uid://ctvap61ctlg4s" path="res://assets/models/train_inside/ic_chair/ic_chair_1armrest.tscn" id="4_gobsp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k3jno"]
+albedo_color = Color(0.2360284, 0.3460808, 0.49262893, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ennxb"]
+albedo_color = Color(0.4896224, 0.48962218, 0.48962218, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kv3xr"]
+albedo_texture = ExtResource("1_dbgam")
+uv1_scale = Vector3(-1, 1, -0.06)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_svuot"]
+albedo_color = Color(0.48962224, 0.48962224, 0.48962218, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g12xv"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cak8p"]
+transparency = 1
+albedo_color = Color(0.039215688, 0.039215688, 0.039215688, 0.69803923)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6e6s"]
+next_pass = SubResource("StandardMaterial3D_cak8p")
+transparency = 1
+albedo_texture = ExtResource("2_gobsp")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_w6e6s")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_redma"]
+albedo_color = Color(0.21950102, 0.21950102, 0.21950102, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gobsp"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="IcTrainOnlyOutside" type="Node3D" unique_id=440518592]
+
+[node name="Roof" type="Node3D" parent="." unique_id=2066714073]
+
+[node name="Blue" type="Node3D" parent="Roof" unique_id=1935395986]
+
+[node name="Middle2" type="CSGBox3D" parent="Roof/Blue" unique_id=188566153]
+transform = Transform3D(0.05529195, 0, 0, 0, 1, 0, 0, 0, 1, 19.706186, 3.4706683, 0.017864466)
+size = Vector3(41.76123, 0.18469238, 2.7246094)
+material = SubResource("StandardMaterial3D_k3jno")
+
+[node name="Left3" type="CSGBox3D" parent="Roof/Blue" unique_id=485074561]
+transform = Transform3D(-0.055291947, -3.345525e-08, -8.076811e-08, 1.5952899e-09, 0.7458182, -0.6661497, 4.5629425e-09, -0.6661497, -0.7458182, 19.706171, 2.969, -1.88)
+size = Vector3(41.76123, 0.18469238, 1.5230408)
+material = SubResource("StandardMaterial3D_k3jno")
+
+[node name="Left4" type="CSGBox3D" parent="Roof/Blue" unique_id=466401179]
+transform = Transform3D(0.055291947, -2.4781404e-08, 1.5566613e-08, 1.5952899e-09, 0.74581826, -0.66614974, 2.7083372e-10, 0.66614974, 0.74581826, 19.706171, 2.969, 1.88)
+size = Vector3(41.76123, 0.18469238, 1.5230408)
+material = SubResource("StandardMaterial3D_k3jno")
+
+[node name="Blue2" type="Node3D" parent="Roof" unique_id=601018817]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Middle2" type="CSGBox3D" parent="Roof/Blue2" unique_id=40926640]
+transform = Transform3D(0.05529195, 0, 0, 0, 1, 0, 0, 0, 1, 19.706186, 3.4706683, 0.017864466)
+size = Vector3(41.76123, 0.18469238, 2.7246094)
+material = SubResource("StandardMaterial3D_k3jno")
+
+[node name="Left3" type="CSGBox3D" parent="Roof/Blue2" unique_id=54309034]
+transform = Transform3D(-0.055291947, -3.345525e-08, -8.076811e-08, 1.5952899e-09, 0.7458182, -0.6661497, 4.5629425e-09, -0.6661497, -0.7458182, 19.706171, 2.969, -1.88)
+size = Vector3(41.76123, 0.18469238, 1.5230408)
+material = SubResource("StandardMaterial3D_k3jno")
+
+[node name="Left4" type="CSGBox3D" parent="Roof/Blue2" unique_id=703631565]
+transform = Transform3D(0.055291947, -2.4781404e-08, 1.5566613e-08, 1.5952899e-09, 0.74581826, -0.66614974, 2.7083372e-10, 0.66614974, 0.74581826, 19.706171, 2.969, 1.88)
+size = Vector3(41.76123, 0.18469238, 1.5230408)
+material = SubResource("StandardMaterial3D_k3jno")
+
+[node name="Gray" type="Node3D" parent="Roof" unique_id=1082319708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.038965225, 0, 0)
+
+[node name="Middle" type="CSGBox3D" parent="Roof/Gray" unique_id=1865547035]
+transform = Transform3D(0.88684887, 0, 0, 0, 1, 0, 0, 0, 1, -0.025735307, 3.4706683, 0.017864466)
+size = Vector3(41.906, 0.18469238, 2.7246094)
+material = SubResource("StandardMaterial3D_ennxb")
+
+[node name="Left" type="CSGBox3D" parent="Roof/Gray" unique_id=179389368]
+transform = Transform3D(-0.8868488, -3.3455255e-08, -8.076812e-08, 2.5587466e-08, 0.74581826, -0.66614974, 7.318678e-08, -0.66614974, -0.74581826, -0.026000274, 2.969, -1.88)
+size = Vector3(41.906, 0.18469238, 1.5230408)
+material = SubResource("StandardMaterial3D_ennxb")
+
+[node name="Left2" type="CSGBox3D" parent="Roof/Gray" unique_id=1066713821]
+transform = Transform3D(0.8868488, -2.4781404e-08, 1.5566613e-08, 2.5587466e-08, 0.74581826, -0.66614974, 4.344006e-09, 0.66614974, 0.74581826, -0.026000274, 2.969, 1.88)
+size = Vector3(41.906, 0.18469238, 1.5230408)
+material = SubResource("StandardMaterial3D_ennxb")
+
+[node name="Body" type="CSGBox3D" parent="." unique_id=541887448]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 0, 0, 0)
+size = Vector3(41.719, 5.069, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Windows" type="CSGBox3D" parent="Body" unique_id=1161470184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0547119e-15, -0.0074157715, -0.04284668)
+operation = 2
+size = Vector3(38.72461, 3.852478, 4.793701)
+material = SubResource("StandardMaterial3D_svuot")
+
+[node name="Window" type="CSGBox3D" parent="Body/Windows" unique_id=1798068412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.564093, -0.15942241, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window" unique_id=909600981]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window2" type="CSGBox3D" parent="Body/Windows" unique_id=1126857590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.924979, -0.15942273, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window2" unique_id=1212937167]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window3" type="CSGBox3D" parent="Body/Windows" unique_id=552697075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.340218, -0.15942304, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window3" unique_id=566408563]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window4" type="CSGBox3D" parent="Body/Windows" unique_id=1264980685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5144086, -0.15942338, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window4" unique_id=191152527]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window5" type="CSGBox3D" parent="Body/Windows" unique_id=1466200430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.90402055, -0.1594237, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window5" unique_id=1230752814]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window6" type="CSGBox3D" parent="Body/Windows" unique_id=392252575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.783827, -0.159424, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window6" unique_id=889306773]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window7" type="CSGBox3D" parent="Body/Windows" unique_id=579029518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.583376, -0.15942435, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window7" unique_id=1242218039]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window8" type="CSGBox3D" parent="Body/Windows" unique_id=2013793876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.174248, -0.15942466, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window8" unique_id=12894164]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Window9" type="CSGBox3D" parent="Body/Windows" unique_id=1788383310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.837538, -0.15942498, -2.2908318)
+size = Vector3(2.2225342, 1.3188477, 1)
+material = SubResource("StandardMaterial3D_g12xv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Windows/Window9" unique_id=740585680]
+transform = Transform3D(1.258922, -8.742278e-08, 8.742278e-08, -1.1005846e-07, -4.371138e-08, 1, -1.1005846e-07, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="Buffer" parent="Body" unique_id=1646505632 instance=ExtResource("3_tbcss")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.59081, 2.844782, 1.7622178)
+
+[node name="Buffer2" parent="Body" unique_id=1412127250 instance=ExtResource("3_tbcss")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.59081, 2.844782, -1.7437584)
+
+[node name="Buffer3" parent="Body" unique_id=36747711 instance=ExtResource("3_tbcss")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -21.512367, 2.844782, 1.7622178)
+
+[node name="Buffer4" parent="Body" unique_id=344899388 instance=ExtResource("3_tbcss")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -21.512367, 2.844782, -1.7437584)
+
+[node name="Bottom" type="Node3D" parent="." unique_id=896470642]
+
+[node name="Wheels" parent="Bottom" unique_id=325981726 instance=ExtResource("2_k3jno")]
+transform = Transform3D(0.885, 0, 0, 0, 0.885, 0, 0, 0, 0.885, 13.431, -3.102, 0)
+
+[node name="Wheels2" parent="Bottom" unique_id=42150290 instance=ExtResource("2_k3jno")]
+transform = Transform3D(0.885, 0, 0, 0, 0.885, 0, 0, 0, 0.885, -13.431176, -3.1016922, 0)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Bottom" unique_id=792969965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3.0443077, 0)
+size = Vector3(16.962646, 1.5175781, 4.8896484)
+material = SubResource("StandardMaterial3D_redma")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Bottom" unique_id=1663412395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.594673, -2.7399864, 0)
+size = Vector3(2.4006653, 0.90893555, 4.8896484)
+material = SubResource("StandardMaterial3D_redma")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Bottom" unique_id=962535704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.595, -2.74, 0)
+size = Vector3(2.4006653, 0.90893555, 4.8896484)
+material = SubResource("StandardMaterial3D_redma")
+
+[node name="Inside" type="Node3D" parent="." unique_id=361172383]
+
+[node name="Seats" type="Node3D" parent="Inside" unique_id=892327639]
+
+[node name="ChairRow2" type="Node3D" parent="Inside/Seats" unique_id=610239661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.74769, -2.1330247, -1.2639709)
+
+[node name="WindowSeat" parent="Inside/Seats/ChairRow2" unique_id=2061312164 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/ChairRow2" unique_id=803581375 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup" type="Node3D" parent="Inside/Seats" unique_id=2057143574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.542203, -2.1330247, -3.564303)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/FourSeatGroup" unique_id=465037056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup/ChairRow3" unique_id=275476130 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup/ChairRow3" unique_id=58827617 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/FourSeatGroup" unique_id=870641023]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup/ChairRow4" unique_id=1810021952 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup/ChairRow4" unique_id=1879590637 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats" unique_id=757571425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.408206, -2.1330247, -1.2639709)
+
+[node name="WindowSeat" parent="Inside/Seats/ChairRow3" unique_id=1250278522 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/ChairRow3" unique_id=1520805883 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup2" type="Node3D" parent="Inside/Seats" unique_id=1763222981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.202719, -2.1330247, -3.564303)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/FourSeatGroup2" unique_id=1883675755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup2/ChairRow3" unique_id=868137803 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup2/ChairRow3" unique_id=1164229442 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/FourSeatGroup2" unique_id=967970770]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup2/ChairRow4" unique_id=895701048 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup2/ChairRow4" unique_id=846490936 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats" unique_id=782170420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7118115, -2.1330247, -1.2639709)
+
+[node name="WindowSeat" parent="Inside/Seats/ChairRow4" unique_id=683256999 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/ChairRow4" unique_id=1455603278 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup3" type="Node3D" parent="Inside/Seats" unique_id=686581318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5063243, -2.1330247, -3.564303)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/FourSeatGroup3" unique_id=1748142906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup3/ChairRow3" unique_id=372926247 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup3/ChairRow3" unique_id=426133646 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/FourSeatGroup3" unique_id=216476442]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup3/ChairRow4" unique_id=1425226393 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup3/ChairRow4" unique_id=1089953427 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow5" type="Node3D" parent="Inside/Seats" unique_id=658166609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1612344, -2.1330247, -1.2639709)
+
+[node name="WindowSeat" parent="Inside/Seats/ChairRow5" unique_id=1960969611 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/ChairRow5" unique_id=336163938 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup4" type="Node3D" parent="Inside/Seats" unique_id=1884389096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.044252872, -2.1330247, -3.564303)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/FourSeatGroup4" unique_id=1801283463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup4/ChairRow3" unique_id=273367432 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.60851836, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup4/ChairRow3" unique_id=217320279 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.60851836, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/FourSeatGroup4" unique_id=1760841680]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup4/ChairRow4" unique_id=1698514558 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup4/ChairRow4" unique_id=285356429 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow6" type="Node3D" parent="Inside/Seats" unique_id=289879665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.431377, -2.1330247, -1.2639709)
+
+[node name="WindowSeat" parent="Inside/Seats/ChairRow6" unique_id=707778375 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/ChairRow6" unique_id=1886148435 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup5" type="Node3D" parent="Inside/Seats" unique_id=1913298770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.636864, -2.1330247, -3.564303)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/FourSeatGroup5" unique_id=1030165446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup5/ChairRow3" unique_id=727010339 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup5/ChairRow3" unique_id=1332567036 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/FourSeatGroup5" unique_id=536751797]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup5/ChairRow4" unique_id=880143399 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup5/ChairRow4" unique_id=1491089937 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow7" type="Node3D" parent="Inside/Seats" unique_id=1621251486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.986168, -2.1330247, -1.2639709)
+
+[node name="WindowSeat" parent="Inside/Seats/ChairRow7" unique_id=1895568547 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/ChairRow7" unique_id=634189743 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup6" type="Node3D" parent="Inside/Seats" unique_id=1863656471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.191654, -2.1330247, -3.564303)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/FourSeatGroup6" unique_id=264557787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup6/ChairRow3" unique_id=1590643795 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup6/ChairRow3" unique_id=1979372337 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/FourSeatGroup6" unique_id=2105248592]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup6/ChairRow4" unique_id=429310586 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup6/ChairRow4" unique_id=1076128243 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow8" type="Node3D" parent="Inside/Seats" unique_id=1896353463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.461773, -2.1330247, -1.2639709)
+
+[node name="WindowSeat" parent="Inside/Seats/ChairRow8" unique_id=1282886321 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/ChairRow8" unique_id=1955821864 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="FourSeatGroup7" type="Node3D" parent="Inside/Seats" unique_id=2124724596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.667259, -2.1330247, -3.564303)
+
+[node name="ChairRow3" type="Node3D" parent="Inside/Seats/FourSeatGroup7" unique_id=357602251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.300332)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup7/ChairRow3" unique_id=197821564 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup7/ChairRow3" unique_id=1650417697 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="ChairRow4" type="Node3D" parent="Inside/Seats/FourSeatGroup7" unique_id=697588340]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.4657488, 0, 1.5314448)
+
+[node name="WindowSeat" parent="Inside/Seats/FourSeatGroup7/ChairRow4" unique_id=530561122 instance=ExtResource("3_g12xv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
+
+[node name="CorridorSeat" parent="Inside/Seats/FourSeatGroup7/ChairRow4" unique_id=581173138 instance=ExtResource("4_gobsp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
+
+[node name="Lights" type="Node3D" parent="Inside" unique_id=1789143216]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Inside/Lights" unique_id=1394630815]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 1.3779651, 0)
+light_color = Color(1, 1, 0.74509805, 1)
+spot_attenuation = -2.21
+spot_angle = 83.47
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Inside/Lights" unique_id=1566215380]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 5.5573244, 1.3779651, 0)
+light_color = Color(1, 1, 0.74509805, 1)
+spot_attenuation = -2.21
+spot_angle = 83.47
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="Inside/Lights" unique_id=1758915409]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 10.429489, 1.3779651, 0)
+light_color = Color(1, 1, 0.74509805, 1)
+spot_attenuation = -2.21
+spot_angle = 83.47
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="Inside/Lights" unique_id=2014458587]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 15.982546, 1.3779651, 0)
+light_color = Color(1, 1, 0.74509805, 1)
+spot_attenuation = -2.21
+spot_angle = 83.47
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="Inside/Lights" unique_id=1741341144]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -5.1349506, 1.3779651, 0)
+light_color = Color(1, 1, 0.74509805, 1)
+spot_attenuation = -2.21
+spot_angle = 83.47
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="Inside/Lights" unique_id=790274738]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -10.395546, 1.3779651, 0)
+light_color = Color(1, 1, 0.74509805, 1)
+spot_attenuation = -2.21
+spot_angle = 83.47
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="Inside/Lights" unique_id=223437541]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -14.349887, 1.3779651, 0)
+light_color = Color(1, 1, 0.74509805, 1)
+spot_attenuation = -2.21
+spot_angle = 83.47
+
+[node name="Bellow" type="Node3D" parent="." unique_id=7338333]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Bellow" unique_id=1941312849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1257312, -20.950146, 0, 0)
+size = Vector3(1.3422852, 4.5371094, 3.553711)
+material = SubResource("StandardMaterial3D_gobsp")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Bellow" unique_id=904637482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1257312, 20.95, 0, 0)
+size = Vector3(1.3422852, 4.5371094, 3.553711)
+material = SubResource("StandardMaterial3D_gobsp")
