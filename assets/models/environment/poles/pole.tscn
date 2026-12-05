@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://i0egmx2er8m3"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lmg63"]
+load_path = "res://.godot/imported/retkes_ablak.png-c070651504a0fd2c96b38a1b95e6c574.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_afueg"]
+transparency = 1
+albedo_texture = SubResource("CompressedTexture2D_lmg63")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fiist"]
+next_pass = SubResource("StandardMaterial3D_afueg")
+albedo_color = Color(0.032533493, 0.2450141, 0, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nag8l"]
+load_path = "res://.godot/imported/retkes_ablak.png-c070651504a0fd2c96b38a1b95e6c574.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_blwwl"]
+transparency = 1
+albedo_texture = SubResource("CompressedTexture2D_nag8l")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dvsy"]
+next_pass = SubResource("StandardMaterial3D_blwwl")
+albedo_color = Color(0.032533493, 0.2450141, 0, 1)
+
+[node name="PoleWithLights" type="Node3D" unique_id=1106392939]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1892063084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.37841797, 6.3162594, -0.32421875)
+size = Vector3(0.24316406, 12.746094, 1.046875)
+material = SubResource("StandardMaterial3D_fiist")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=79220027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9195869, 6.2743893, -0.32421875)
+size = Vector3(0.24316406, 12.6623535, 1.046875)
+material = SubResource("StandardMaterial3D_7dvsy")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=44990504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 0.45367432, -0.33112764)
+size = Vector3(1.3789063, 0.09265137, 0.7597656)
+material = SubResource("StandardMaterial3D_7dvsy")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=839845870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 2.195228, -0.33112764)
+size = Vector3(1.3789063, 0.09265137, 0.7597656)
+material = SubResource("StandardMaterial3D_7dvsy")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=463627105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 3.9442296, -0.33112764)
+size = Vector3(1.3789063, 0.09265137, 0.7597656)
+material = SubResource("StandardMaterial3D_7dvsy")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=1547902364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 5.22879, -0.33112764)
+size = Vector3(1.3789063, 0.09265137, 0.7597656)
+material = SubResource("StandardMaterial3D_7dvsy")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=1613920259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 6.5219107, -0.33112764)
+size = Vector3(1.3789063, 0.09265137, 0.7597656)
+material = SubResource("StandardMaterial3D_7dvsy")
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=1676886132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 8.263464, -0.33112764)
+size = Vector3(1.3789063, 0.09265137, 0.7597656)
+material = SubResource("StandardMaterial3D_7dvsy")
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=1687229454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2766707, 11.013545, -0.33112764)
+size = Vector3(5.379822, 0.09265137, 0.7597656)
+material = SubResource("StandardMaterial3D_7dvsy")
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=1941884164]
+transform = Transform3D(0.74649847, -0.66538715, 0, 0.66538715, 0.74649847, 0, 0, 0, 1, 2.4654992, 9.659997, -0.33112764)
+size = Vector3(4.0781784, 0.09265137, 0.7597656)
+material = SubResource("StandardMaterial3D_7dvsy")

@@ -7,9 +7,6 @@
 [ext_resource type="PackedScene" uid="uid://d1idhvpsv0h3s" path="res://assets/models/train_inside/inner_door/inner_door.tscn" id="5_atr3w"]
 [ext_resource type="PackedScene" uid="uid://dwvxb1m3tq3jd" path="res://assets/models/train_inside/outer_door/outer_door.tscn" id="6_kjsol"]
 [ext_resource type="PackedScene" uid="uid://bcvymmnl7fb6h" path="res://assets/models/train_inside/simple_display/simple_display.tscn" id="7_k22lo"]
-[ext_resource type="PackedScene" uid="uid://ch7pbh8nce686" path="res://assets/models/trains/ic_train/ic_train_second_outside.tscn" id="8_hi40d"]
-[ext_resource type="PackedScene" uid="uid://dh0hw6h7kfbag" path="res://assets/models/trains/ic_train/ic_train_first_outside.tscn" id="9_ennxb"]
-[ext_resource type="PackedScene" uid="uid://857aw5v2f35u" path="res://assets/models/trains/ic_train/locomotive.tscn" id="10_lyk6d"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_82aup"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -52,13 +49,13 @@ material = SubResource("StandardMaterial3D_atr3w")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1itna"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_lyk6d"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_k22lo"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_68hw2"]
 resource_local_to_scene = true
 shading_mode = 0
-albedo_texture = SubResource("ViewportTexture_lyk6d")
+albedo_texture = SubResource("ViewportTexture_k22lo")
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_4spkl"]
 viewport_path = NodePath("SubViewport")
@@ -266,63 +263,63 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.3841858e-07, -0.6940604
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Body/Right/Lights" unique_id=2134105360]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 13.593447, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1081881545]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 11.734783, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="Body/Right/Lights" unique_id=783404286]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 9.816776, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D4" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1453585658]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 7.608458, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D5" type="SpotLight3D" parent="Body/Right/Lights" unique_id=789740242]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 5.8046575, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D6" type="SpotLight3D" parent="Body/Right/Lights" unique_id=449044740]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 3.6984253, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D7" type="SpotLight3D" parent="Body/Right/Lights" unique_id=145577198]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 1.7874842, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D8" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1107078919]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -0.3524413, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D9" type="SpotLight3D" parent="Body/Right/Lights" unique_id=188204357]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -2.1924822, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D10" type="SpotLight3D" parent="Body/Right/Lights" unique_id=2064077318]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -4.170412, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D11" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1582438489]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -6.003412, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D12" type="SpotLight3D" parent="Body/Right/Lights" unique_id=854119110]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -8.03368, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D13" type="SpotLight3D" parent="Body/Right/Lights" unique_id=883562646]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -10.001947, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D14" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1563682196]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -12.03113, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D15" type="SpotLight3D" parent="Body/Right/Lights" unique_id=1279499757]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -13.884962, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="Left" type="CSGBox3D" parent="Body" unique_id=1842100182]
 transform = Transform3D(-1, -8.742278e-08, -3.821371e-15, 0, -4.371139e-08, 1, -8.742278e-08, 1, 4.371139e-08, -1.072, 2.635437, -1.8970921)
@@ -488,63 +485,63 @@ transform = Transform3D(1, 7.1054274e-15, 2.1175824e-22, -7.1054274e-15, 0.99999
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=197027570]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 13.593447, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1746654644]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 11.734783, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1637706113]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 9.816776, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D4" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=663925893]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 7.608458, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D5" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=869951412]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 5.8046575, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D6" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1323543071]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 3.6984253, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D7" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1788617899]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, 1.7874842, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D8" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=865586612]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -0.3524413, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D9" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1484861827]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -2.1924822, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D10" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=11019782]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -4.170412, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D11" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1352950093]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -6.003412, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D12" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=628797672]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -8.03368, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D13" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=804980996]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -10.001947, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D14" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=857011410]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -12.03113, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="SpotLight3D15" type="SpotLight3D" parent="Body/Left/Lights2" unique_id=1160207105]
 transform = Transform3D(1, 0, 0, 0, -0.101258285, -0.9948602, 0, 0.9948602, -0.101258285, -13.884962, 0, 2.45387)
-light_energy = 1.408
+spot_attenuation = -0.76
 
 [node name="Roof" type="Node3D" parent="Body" unique_id=1078231943]
 
@@ -1025,9 +1022,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, 0)
 [node name="CorridorSeat" parent="Inside/Seats/Left/ChairRow19" unique_id=351863284 instance=ExtResource("2_4rcnn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.473, -0.8001876)
 
-[node name="Camera3D" type="Camera3D" parent="Inside" unique_id=166650841]
-transform = Transform3D(-0.6699174, 0, -0.7424357, 0, 1, 0, 0.7424357, 0, -0.6699174, -6.5566854, 2.3294935, 2.1373932)
-
 [node name="InnerWall" type="CSGBox3D" parent="Inside" unique_id=1787125800]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.270888, 2.6320858, 0.42248535)
 size = Vector3(0.23925781, 6.2641716, 4.76416)
@@ -1111,21 +1105,6 @@ transform = Transform3D(0.96213466, 0.2725746, -1.7153526e-07, -0.2725746, 0.962
 
 [node name="MeshInstance3D" parent="Inside/Display/SimpleDisplay4" index="1" unique_id=408387628]
 surface_material_override/0 = SubResource("StandardMaterial3D_ix32j")
-
-[node name="IcTrainOnlyOutside" parent="." unique_id=440518592 instance=ExtResource("8_hi40d")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 190.73055, 2.3211432, 44.04299)
-
-[node name="IcTrainOnlyOutside2" parent="." unique_id=1297895820 instance=ExtResource("8_hi40d")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.631, 2.3211432, 44.04299)
-
-[node name="IcTrainOnlyOutside3" parent="." unique_id=227893859 instance=ExtResource("8_hi40d")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 104.50727, 2.3211432, 44.04299)
-
-[node name="IcTrainOnlyOutside4" parent="." unique_id=804216338 instance=ExtResource("9_ennxb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.51946, 2.321, 44.04309)
-
-[node name="Locomotive" parent="." unique_id=813658290 instance=ExtResource("10_lyk6d")]
-transform = Transform3D(-1, 0, 1.1920929e-07, 0, 1, 0, -1.1920929e-07, 0, -1, 24.310326, 1.8900094, 44.07718)
 
 [editable path="Inside/Display/SimpleDisplay"]
 [editable path="Inside/Display/SimpleDisplay2"]

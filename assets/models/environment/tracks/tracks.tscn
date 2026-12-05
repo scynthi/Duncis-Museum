@@ -1,0 +1,521 @@
+[gd_scene format=3 uid="uid://c7u56fmbl1nd"]
+
+[ext_resource type="Texture2D" uid="uid://crr6vl32h2fu6" path="res://assets/textures/custom/asphalt.jpg" id="1_q5dmn"]
+[ext_resource type="Texture2D" uid="uid://7cftlh12gae4" path="res://assets/textures/custom/metal.jpg" id="2_e6tpk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kv3xr"]
+albedo_texture = ExtResource("1_q5dmn")
+uv1_scale = Vector3(0.97, 0.255, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6e6s"]
+albedo_texture = ExtResource("2_e6tpk")
+uv1_scale = Vector3(100, 1, 1)
+
+[node name="Tracks" type="Node3D" unique_id=489784127]
+
+[node name="Bottoms" type="Node3D" parent="." unique_id=2024502604]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Bottoms" unique_id=961439424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Bottoms" unique_id=881302532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4800613, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Bottoms" unique_id=2042004920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8447967, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="Bottoms" unique_id=939229013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.307702, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="Bottoms" unique_id=1026234913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.76178, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="Bottoms" unique_id=2138774191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2488966, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="Bottoms" unique_id=933809391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.817847, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="Bottoms" unique_id=1012729777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.321523, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="Bottoms" unique_id=447584843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.7824955, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="Bottoms" unique_id=208112530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.262557, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="Bottoms" unique_id=1453610271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.627293, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="Bottoms" unique_id=1123272116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.090199, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="Bottoms" unique_id=943459721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.544275, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="Bottoms" unique_id=1307009887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.031391, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="Bottoms" unique_id=794126816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.600342, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="Bottoms" unique_id=1734562130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.10402, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="Bottoms" unique_id=1562126205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.72265, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="Bottoms" unique_id=1540923257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.202713, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="Bottoms" unique_id=803690670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.567448, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="Bottoms" unique_id=1963669950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.030354, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D21" type="CSGBox3D" parent="Bottoms" unique_id=346185292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.48443, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D22" type="CSGBox3D" parent="Bottoms" unique_id=879864608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.971546, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D23" type="CSGBox3D" parent="Bottoms" unique_id=1632687190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.540497, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D24" type="CSGBox3D" parent="Bottoms" unique_id=2128053345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.044174, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D25" type="CSGBox3D" parent="Bottoms" unique_id=2005782312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.61988, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D26" type="CSGBox3D" parent="Bottoms" unique_id=1965219682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.09994, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D27" type="CSGBox3D" parent="Bottoms" unique_id=914612519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.464676, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D28" type="CSGBox3D" parent="Bottoms" unique_id=1744110961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.92758, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D29" type="CSGBox3D" parent="Bottoms" unique_id=2046895861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.38166, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D30" type="CSGBox3D" parent="Bottoms" unique_id=109169863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.868774, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D31" type="CSGBox3D" parent="Bottoms" unique_id=1337454141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.437725, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D32" type="CSGBox3D" parent="Bottoms" unique_id=72850669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.941402, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D33" type="CSGBox3D" parent="Bottoms" unique_id=243083461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.3876, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D34" type="CSGBox3D" parent="Bottoms" unique_id=1735819660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.86766, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D35" type="CSGBox3D" parent="Bottoms" unique_id=1354196694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.232395, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D36" type="CSGBox3D" parent="Bottoms" unique_id=2119453571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.6953, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D37" type="CSGBox3D" parent="Bottoms" unique_id=522254665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 53.14938, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D38" type="CSGBox3D" parent="Bottoms" unique_id=371270405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.636494, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D39" type="CSGBox3D" parent="Bottoms" unique_id=1507099874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56.205444, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D40" type="CSGBox3D" parent="Bottoms" unique_id=1698305807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.70912, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D41" type="CSGBox3D" parent="Bottoms" unique_id=469801462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 59.202587, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D42" type="CSGBox3D" parent="Bottoms" unique_id=1377164513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.682648, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D43" type="CSGBox3D" parent="Bottoms" unique_id=966523863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.047382, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D44" type="CSGBox3D" parent="Bottoms" unique_id=1308086156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.51029, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D45" type="CSGBox3D" parent="Bottoms" unique_id=1935284164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 64.96437, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D46" type="CSGBox3D" parent="Bottoms" unique_id=1738688382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.45148, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D47" type="CSGBox3D" parent="Bottoms" unique_id=1649998657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68.02043, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D48" type="CSGBox3D" parent="Bottoms" unique_id=77978564]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 69.52411, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D49" type="CSGBox3D" parent="Bottoms" unique_id=252493367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.764404, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D50" type="CSGBox3D" parent="Bottoms" unique_id=435476433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.277287, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D51" type="CSGBox3D" parent="Bottoms" unique_id=1917495350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.708336, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D52" type="CSGBox3D" parent="Bottoms" unique_id=1017755272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.20466, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D53" type="CSGBox3D" parent="Bottoms" unique_id=66648597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.628952, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D54" type="CSGBox3D" parent="Bottoms" unique_id=1094025126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.14889, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D55" type="CSGBox3D" parent="Bottoms" unique_id=90688370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32.784157, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D56" type="CSGBox3D" parent="Bottoms" unique_id=1076891996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.32125, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D57" type="CSGBox3D" parent="Bottoms" unique_id=15737194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.867172, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D58" type="CSGBox3D" parent="Bottoms" unique_id=918514705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.380058, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D59" type="CSGBox3D" parent="Bottoms" unique_id=941305074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.811108, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D60" type="CSGBox3D" parent="Bottoms" unique_id=548293302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.30743, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D61" type="CSGBox3D" parent="Bottoms" unique_id=1743509213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.861233, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D62" type="CSGBox3D" parent="Bottoms" unique_id=934571877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.381172, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D63" type="CSGBox3D" parent="Bottoms" unique_id=2050069123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.016438, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D64" type="CSGBox3D" parent="Bottoms" unique_id=1596172218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.553532, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D65" type="CSGBox3D" parent="Bottoms" unique_id=1921658103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.099453, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D66" type="CSGBox3D" parent="Bottoms" unique_id=2003506541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.612339, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D67" type="CSGBox3D" parent="Bottoms" unique_id=977912907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.043388, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D68" type="CSGBox3D" parent="Bottoms" unique_id=1674711966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.539711, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D69" type="CSGBox3D" parent="Bottoms" unique_id=606493979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.046246, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D70" type="CSGBox3D" parent="Bottoms" unique_id=1751370203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.566185, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D71" type="CSGBox3D" parent="Bottoms" unique_id=559252619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.20145, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D72" type="CSGBox3D" parent="Bottoms" unique_id=1451516314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.7385445, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D73" type="CSGBox3D" parent="Bottoms" unique_id=1231000661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.284462, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D74" type="CSGBox3D" parent="Bottoms" unique_id=836001789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7973557, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D75" type="CSGBox3D" parent="Bottoms" unique_id=912485582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2284012, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D76" type="CSGBox3D" parent="Bottoms" unique_id=174331769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7247238, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D77" type="CSGBox3D" parent="Bottoms" unique_id=353817405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55.06213, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D78" type="CSGBox3D" parent="Bottoms" unique_id=932638705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53.568665, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D79" type="CSGBox3D" parent="Bottoms" unique_id=383805591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.088604, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D80" type="CSGBox3D" parent="Bottoms" unique_id=661911105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.72387, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D81" type="CSGBox3D" parent="Bottoms" unique_id=1481527779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.260963, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D82" type="CSGBox3D" parent="Bottoms" unique_id=247675948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.80688, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D83" type="CSGBox3D" parent="Bottoms" unique_id=2112276130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.319775, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D84" type="CSGBox3D" parent="Bottoms" unique_id=1669756845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.75082, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D85" type="CSGBox3D" parent="Bottoms" unique_id=834500485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.247143, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D86" type="CSGBox3D" parent="Bottoms" unique_id=851405533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -64.02042, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D87" type="CSGBox3D" parent="Bottoms" unique_id=1809536356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.557514, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D88" type="CSGBox3D" parent="Bottoms" unique_id=1297487521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.10343, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D89" type="CSGBox3D" parent="Bottoms" unique_id=950583193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -59.616325, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D90" type="CSGBox3D" parent="Bottoms" unique_id=1619479122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.04737, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D91" type="CSGBox3D" parent="Bottoms" unique_id=1462509353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.543694, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D92" type="CSGBox3D" parent="Bottoms" unique_id=1715846674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -73.023605, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D93" type="CSGBox3D" parent="Bottoms" unique_id=1105058006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -71.5607, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D94" type="CSGBox3D" parent="Bottoms" unique_id=1488592285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -70.10662, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D95" type="CSGBox3D" parent="Bottoms" unique_id=778165487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68.619514, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D96" type="CSGBox3D" parent="Bottoms" unique_id=1698648743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -67.05056, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D97" type="CSGBox3D" parent="Bottoms" unique_id=1314936416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -65.54688, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D98" type="CSGBox3D" parent="Bottoms" unique_id=1041793679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70.90493, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D99" type="CSGBox3D" parent="Bottoms" unique_id=203559422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72.367836, -0.48999023, 0)
+size = Vector3(1, 0.26708984, 5.014)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=657410543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.10743594, -2.006787)
+size = Vector3(146.56348, 0.49023438, 0.18261719)
+material = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=2113774618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.10743594, 1.9570645)
+size = Vector3(146.56348, 0.49023438, 0.18261719)
+material = SubResource("StandardMaterial3D_w6e6s")

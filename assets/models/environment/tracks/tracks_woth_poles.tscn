@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://beru8x7tcab5g"]
+
+[ext_resource type="PackedScene" uid="uid://c7u56fmbl1nd" path="res://assets/models/environment/tracks/tracks.tscn" id="1_yewlu"]
+[ext_resource type="PackedScene" uid="uid://i0egmx2er8m3" path="res://assets/models/environment/poles/pole.tscn" id="2_5okaq"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kv3xr"]
+top_radius = 0.06982422
+bottom_radius = 0.06982422
+height = 25.60083
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6e6s"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="TracksWothPoles" type="Node3D" unique_id=73044225]
+
+[node name="Tracks" parent="." unique_id=489784127 instance=ExtResource("1_yewlu")]
+
+[node name="PoleWithLights" parent="." unique_id=1106392939 instance=ExtResource("2_5okaq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -21.062128, -0.24163294, 4.725771)
+
+[node name="Cable" type="MeshInstance3D" parent="PoleWithLights" unique_id=438145571]
+transform = Transform3D(1, -4.371139e-08, 4.371139e-08, 4.371139e-08, -4.371139e-08, -1, 4.371139e-08, 1, -4.3711385e-08, 4.942199, 10.939951, 12.1866455)
+mesh = SubResource("CylinderMesh_kv3xr")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="PoleWithLights2" parent="." unique_id=1692743683 instance=ExtResource("2_5okaq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.419897, -0.24163294, 4.725771)
+
+[node name="Cable" type="MeshInstance3D" parent="PoleWithLights2" unique_id=736386758]
+transform = Transform3D(1, -4.371139e-08, 4.371139e-08, 4.371139e-08, -4.371139e-08, -1, 4.371139e-08, 1, -4.3711385e-08, 4.942199, 10.939951, 12.1866455)
+mesh = SubResource("CylinderMesh_kv3xr")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="PoleWithLights3" parent="." unique_id=1737743357 instance=ExtResource("2_5okaq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 29.979523, -0.24163294, 4.725771)
+
+[node name="Cable" type="MeshInstance3D" parent="PoleWithLights3" unique_id=1135806605]
+transform = Transform3D(1, -4.371139e-08, 4.371139e-08, 4.371139e-08, -4.371139e-08, -1, 4.371139e-08, 1, -4.3711385e-08, 4.942199, 10.939951, 12.1866455)
+mesh = SubResource("CylinderMesh_kv3xr")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="PoleWithLights6" parent="." unique_id=1489740830 instance=ExtResource("2_5okaq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 49.50187, -0.24163294, 4.725771)
+
+[node name="Cable" type="MeshInstance3D" parent="PoleWithLights6" unique_id=1277770149]
+transform = Transform3D(1, -4.371139e-08, 4.371139e-08, 4.371139e-08, -4.371139e-08, -1, 4.371139e-08, 1, -4.3711385e-08, 4.942199, 10.939951, 12.1866455)
+mesh = SubResource("CylinderMesh_kv3xr")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="PoleWithLights4" parent="." unique_id=172093511 instance=ExtResource("2_5okaq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -46.55267, -0.24163294, 4.725771)
+
+[node name="Cable" type="MeshInstance3D" parent="PoleWithLights4" unique_id=2145441606]
+transform = Transform3D(1, -4.371139e-08, 4.371139e-08, 4.371139e-08, -4.371139e-08, -1, 4.371139e-08, 1, -4.3711385e-08, 4.942199, 10.939951, 12.1866455)
+mesh = SubResource("CylinderMesh_kv3xr")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="PoleWithLights5" parent="." unique_id=413871102 instance=ExtResource("2_5okaq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -72.041695, -0.24163294, 4.725771)
+
+[node name="Cable" type="MeshInstance3D" parent="PoleWithLights5" unique_id=670860686]
+transform = Transform3D(1, -4.371139e-08, 4.371139e-08, 4.371139e-08, -4.371139e-08, -1, 4.371139e-08, 1, -4.3711385e-08, 4.942199, 10.939951, 12.1866455)
+mesh = SubResource("CylinderMesh_kv3xr")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")

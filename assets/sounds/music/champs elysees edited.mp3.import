@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dugl46u4vtpeg"
+path="res://.godot/imported/champs elysees edited.mp3-164e27d1bd1c30db66005a5c76df9295.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/music/champs elysees edited.mp3"
+dest_files=["res://.godot/imported/champs elysees edited.mp3-164e27d1bd1c30db66005a5c76df9295.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

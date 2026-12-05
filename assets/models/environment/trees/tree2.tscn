@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://60t4irjitmo6"]
+
+[ext_resource type="Texture2D" uid="uid://m7gqfs1cyijg" path="res://assets/textures/custom/bark.jpg" id="1_3ix4u"]
+[ext_resource type="Texture2D" uid="uid://dpi445wqg40yu" path="res://assets/textures/custom/leaves.jpg" id="2_1wdfl"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kv3xr"]
+top_radius = 0.12060547
+bottom_radius = 0.12060547
+height = 1.2626953
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6e6s"]
+albedo_texture = ExtResource("1_3ix4u")
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_w6cm1"]
+top_radius = 0.10449219
+bottom_radius = 0.10449219
+height = 1.3041992
+
+[sub_resource type="SphereMesh" id="SphereMesh_kv3xr"]
+radius = 1.0
+height = 2.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nukep"]
+albedo_texture = ExtResource("2_1wdfl")
+
+[node name="Tree" type="Node3D" unique_id=2023739567]
+
+[node name="Trunk" type="Node3D" parent="." unique_id=1032052725]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Trunk" unique_id=1484578500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.63134766, 0)
+mesh = SubResource("CylinderMesh_kv3xr")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Trunk" unique_id=233722666]
+transform = Transform3D(0.9091371, 0.41649687, 0, -0.41649687, 0.9091371, 0, 0, 0, 1, 0.2873245, 1.4221704, 0)
+mesh = SubResource("CylinderMesh_w6cm1")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Trunk" unique_id=711154585]
+transform = Transform3D(0.84188735, 0.3856882, 0.37745276, -0.51356614, 0.7874432, 0.34085667, -0.16575822, -0.4808098, 0.8610148, 0.08378914, 2.416198, -0.30628794)
+mesh = SubResource("CylinderMesh_w6cm1")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Trunk" unique_id=240003811]
+transform = Transform3D(0.93372655, -0.32403508, -0.15217282, 0.29647934, 0.9381926, -0.17859153, 0.20063733, 0.12163959, 0.9720847, -0.18491536, 1.7796497, 0.064266026)
+mesh = SubResource("CylinderMesh_w6cm1")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="Leaves" type="Node3D" parent="." unique_id=1288075810]
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Leaves" unique_id=284891220]
+transform = Transform3D(0.7934495, 0, 0, 0, 0.63333297, 0, 0, 0, 0.6485239, 0.19069582, 3.0467455, -0.23403794)
+mesh = SubResource("SphereMesh_kv3xr")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_nukep")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Leaves" unique_id=1451546199]
+transform = Transform3D(0.43518293, 0, 0, 0, 0.42322183, 0, 0, 0, 0.41353816, 0.569836, 2.1105697, -0.10833308)
+mesh = SubResource("SphereMesh_kv3xr")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_nukep")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="Leaves" unique_id=2120122537]
+transform = Transform3D(0.43518293, 0, 0, 0, 0.42322183, 0, 0, 0, 0.41353816, -0.25206846, 2.5589454, 0.16861194)
+mesh = SubResource("SphereMesh_kv3xr")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_nukep")

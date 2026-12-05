@@ -48,36 +48,36 @@ albedo_color = Color(0, 0, 0, 1)
 [node name="Blue" type="Node3D" parent="Roof" unique_id=1935395986]
 
 [node name="Middle2" type="CSGBox3D" parent="Roof/Blue" unique_id=188566153]
-transform = Transform3D(0.05529195, 0, 0, 0, 1, 0, 0, 0, 1, 19.706186, 3.4706683, 0.017864466)
-size = Vector3(41.76123, 0.18469238, 2.7246094)
+transform = Transform3D(0.05529195, 0, 0, 0, 1, 0, 0, 0, 1, 19.706186, 3.0192828, 0.017864466)
+size = Vector3(41.76123, 1.0874634, 2.7246094)
 material = SubResource("StandardMaterial3D_k3jno")
 
 [node name="Left3" type="CSGBox3D" parent="Roof/Blue" unique_id=485074561]
-transform = Transform3D(-0.055291947, -3.345525e-08, -8.076811e-08, 1.5952899e-09, 0.7458182, -0.6661497, 4.5629425e-09, -0.6661497, -0.7458182, 19.706171, 2.969, -1.88)
-size = Vector3(41.76123, 0.18469238, 1.5230408)
+transform = Transform3D(-0.055291947, -3.345525e-08, -8.076811e-08, 1.5952899e-09, 0.7458182, -0.6661497, 4.5629425e-09, -0.6661497, -0.7458182, 19.706171, 2.7141047, -1.6523324)
+size = Vector3(41.76123, 0.8682251, 1.5230408)
 material = SubResource("StandardMaterial3D_k3jno")
 
 [node name="Left4" type="CSGBox3D" parent="Roof/Blue" unique_id=466401179]
-transform = Transform3D(0.055291947, -2.4781404e-08, 1.5566613e-08, 1.5952899e-09, 0.74581826, -0.66614974, 2.7083372e-10, 0.66614974, 0.74581826, 19.706171, 2.969, 1.88)
-size = Vector3(41.76123, 0.18469238, 1.5230408)
+transform = Transform3D(0.055291947, -2.4781404e-08, 1.5566613e-08, 1.5952899e-09, 0.74581826, -0.66614974, 2.7083372e-10, 0.66614974, 0.74581826, 19.706171, 2.7111912, 1.6497303)
+size = Vector3(41.76123, 0.8760376, 1.5230408)
 material = SubResource("StandardMaterial3D_k3jno")
 
 [node name="Blue2" type="Node3D" parent="Roof" unique_id=601018817]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Middle2" type="CSGBox3D" parent="Roof/Blue2" unique_id=40926640]
-transform = Transform3D(0.05529195, 0, 0, 0, 1, 0, 0, 0, 1, 19.706186, 3.4706683, 0.017864466)
-size = Vector3(41.76123, 0.18469238, 2.7246094)
+transform = Transform3D(0.05529195, 0, 0, 0, 1, 0, 0, 0, 1, 19.706186, 2.9272418, 0.017864466)
+size = Vector3(41.76123, 1.2715454, 2.7246094)
 material = SubResource("StandardMaterial3D_k3jno")
 
 [node name="Left3" type="CSGBox3D" parent="Roof/Blue2" unique_id=54309034]
-transform = Transform3D(-0.055291947, -3.345525e-08, -8.076811e-08, 1.5952899e-09, 0.7458182, -0.6661497, 4.5629425e-09, -0.6661497, -0.7458182, 19.706171, 2.969, -1.88)
-size = Vector3(41.76123, 0.18469238, 1.5230408)
+transform = Transform3D(-0.055291947, -3.345525e-08, -8.076811e-08, 1.5952899e-09, 0.7458182, -0.6661497, 4.5629425e-09, -0.6661497, -0.7458182, 19.706171, 2.6771414, -1.6193178)
+size = Vector3(41.76123, 0.9673462, 1.5230408)
 material = SubResource("StandardMaterial3D_k3jno")
 
 [node name="Left4" type="CSGBox3D" parent="Roof/Blue2" unique_id=703631565]
-transform = Transform3D(0.055291947, -2.4781404e-08, 1.5566613e-08, 1.5952899e-09, 0.74581826, -0.66614974, 2.7083372e-10, 0.66614974, 0.74581826, 19.706171, 2.969, 1.88)
-size = Vector3(41.76123, 0.18469238, 1.5230408)
+transform = Transform3D(0.055291947, -2.4781407e-08, 1.5566613e-08, 1.5952899e-09, 0.74581826, -0.66614974, 2.7083358e-10, 0.66614974, 0.74581826, 19.706171, 2.6900694, 1.6308647)
+size = Vector3(41.76123, 0.9326782, 1.5230408)
 material = SubResource("StandardMaterial3D_k3jno")
 
 [node name="Gray" type="Node3D" parent="Roof" unique_id=1082319708]

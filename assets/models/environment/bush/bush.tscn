@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dn2gx3i5hk3y7"]
+
+[ext_resource type="Texture2D" uid="uid://dld47wrmin2dh" path="res://assets/textures/custom/bush.png" id="1_6hcdl"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_kv3xr"]
+size = Vector2(4.635, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8nnbm"]
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("1_6hcdl")
+
+[node name="Bush" type="Node3D" unique_id=1409622259]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1445824823]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.92612064, 0)
+mesh = SubResource("PlaneMesh_kv3xr")
+surface_material_override/0 = SubResource("StandardMaterial3D_8nnbm")
