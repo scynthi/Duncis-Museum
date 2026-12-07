@@ -1,9 +1,14 @@
-[gd_scene load_steps=3 format=3 uid="uid://dtbiesi5h4efp"]
+[gd_scene format=3 uid="uid://dtbiesi5h4efp"]
 
 [ext_resource type="Script" uid="uid://dnr8wpafdollu" path="res://ui/loading_screen/loading_screen.gd" id="1_5ijxv"]
+[ext_resource type="Texture2D" uid="uid://blfhvurlulmak" path="res://assets/textures/custom/bg.png" id="2_7w6sp"]
+[ext_resource type="Texture2D" uid="uid://qxsf6ku83o64" path="res://assets/textures/custom/logo.png" id="2_dyir8"]
 [ext_resource type="Theme" uid="uid://bf1vvjeptw4fv" path="res://assets/ui_assets/themes/default_theme.tres" id="2_sw7at"]
 
-[node name="LoadingScreen" type="Control"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kv3xr"]
+bg_color = Color(0.88235295, 0.1764706, 0.8117647, 1)
+
+[node name="LoadingScreen" type="Control" unique_id=1563652221]
 texture_filter = 1
 layout_mode = 3
 anchors_preset = 15
@@ -13,16 +18,16 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_5ijxv")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1675280475]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0, 0, 1)
+texture = ExtResource("2_7w6sp")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1578270663]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -31,17 +36,16 @@ grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1651857441]
 layout_mode = 2
 alignment = 1
 
-[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/VBoxContainer" unique_id=106933164]
 layout_mode = 2
-theme = ExtResource("2_sw7at")
-theme_override_font_sizes/font_size = 36
-text = "Loading...."
+texture = ExtResource("2_dyir8")
 
-[node name="ProgressBar" type="ProgressBar" parent="HBoxContainer/VBoxContainer"]
+[node name="ProgressBar" type="ProgressBar" parent="HBoxContainer/VBoxContainer" unique_id=512117652]
 layout_mode = 2
 theme = ExtResource("2_sw7at")
+theme_override_styles/fill = SubResource("StyleBoxFlat_kv3xr")
 step = 0.1

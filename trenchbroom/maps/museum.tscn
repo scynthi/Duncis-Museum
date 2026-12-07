@@ -1,0 +1,1143 @@
+[gd_scene format=3 uid="uid://cqdh4t6ek0mbi"]
+
+[ext_resource type="Script" uid="uid://b6mkhetosrr2" path="res://trenchbroom/maps/museum/museum.gd" id="1_uhnu8"]
+[ext_resource type="Texture2D" uid="uid://c0usny6nr2rs" path="res://assets/textures/custom/ground.jpg" id="1_wjrkx"]
+[ext_resource type="PackedScene" uid="uid://nb87nmyy612u" path="res://entities/player/player.tscn" id="1_xtmt7"]
+[ext_resource type="Texture2D" uid="uid://b7ka3mvhpk34b" path="res://assets/textures/custom/forest_clean.png" id="2_841aa"]
+[ext_resource type="PackedScene" uid="uid://beru8x7tcab5g" path="res://assets/models/environment/tracks/tracks_woth_poles.tscn" id="3_841aa"]
+[ext_resource type="Texture2D" uid="uid://crr6vl32h2fu6" path="res://assets/textures/custom/asphalt.jpg" id="4_g2j2c"]
+[ext_resource type="PackedScene" uid="uid://dh0hw6h7kfbag" path="res://assets/models/trains/ic_train/ic_train_first_outside.tscn" id="5_xtmt7"]
+[ext_resource type="PackedScene" uid="uid://ch7pbh8nce686" path="res://assets/models/trains/ic_train/ic_train_second_outside.tscn" id="6_u3se8"]
+[ext_resource type="FontFile" uid="uid://7htxca65mquu" path="res://assets/ui_assets/fonts/vcr_osd_mono.ttf" id="7_wlebb"]
+[ext_resource type="PackedScene" uid="uid://857aw5v2f35u" path="res://assets/models/trains/ic_train/locomotive.tscn" id="8_qegrj"]
+[ext_resource type="AudioStream" uid="uid://rdyxalxum33k" path="res://assets/sounds/music/szili_megy.mp3" id="9_dg0v5"]
+[ext_resource type="AudioStream" uid="uid://dmcmrb5mqq0jb" path="res://assets/sounds/music/arrived_at_station.mp3" id="11_dg0v5"]
+[ext_resource type="Script" uid="uid://b76svpeymde4s" path="res://trenchbroom/maps/museum/other_nodes.gd" id="11_qaq33"]
+[ext_resource type="PackedScene" uid="uid://bkgr62a76csv4" path="res://assets/models/museum/door/door.tscn" id="12_3galn"]
+[ext_resource type="Script" uid="uid://do4eodqclyngw" path="res://trenchbroom/maps/museum/main_hall.gd" id="12_j67rf"]
+[ext_resource type="Texture2D" uid="uid://qxsf6ku83o64" path="res://assets/textures/custom/logo.png" id="14_r5e63"]
+[ext_resource type="Texture2D" uid="uid://dccb2ofmij5j3" path="res://assets/textures/custom/IMG_20260731_160651_534.jpg" id="15_b32vo"]
+[ext_resource type="Texture2D" uid="uid://d4nxev0jbq5pk" path="res://assets/textures/custom/fldsmdfr.png" id="16_56h3n"]
+[ext_resource type="AudioStream" uid="uid://drpsfjllrko8o" path="res://assets/sounds/music/first_enter.mp3" id="16_57ln0"]
+[ext_resource type="Texture2D" uid="uid://bpflhhsetstrv" path="res://assets/textures/custom/lockwood.jpg" id="17_oyjsu"]
+[ext_resource type="AudioStream" uid="uid://b8kgk6ed7aw04" path="res://assets/sounds/music/Charlie's Inferno Jazz.mp3" id="17_ppe3c"]
+[ext_resource type="Material" uid="uid://d042nhe6muw8r" path="res://assets/textures/custom/painting.tres" id="17_wjjkp"]
+[ext_resource type="Texture2D" uid="uid://0tkspwnfm1rl" path="res://assets/textures/custom/Flint_Lockwood.webp" id="18_5r17p"]
+[ext_resource type="AudioStream" uid="uid://bk2xh8i1qbqad" path="res://assets/sounds/music/lights_turn_on.mp3" id="18_dv7ul"]
+[ext_resource type="Texture2D" uid="uid://bm8qoiepumeg4" path="res://assets/textures/custom/cloudy.webp" id="18_ks2va"]
+[ext_resource type="Texture2D" uid="uid://c7r17g7t3rc0l" path="res://assets/textures/custom/cloudy_cartoon.jpg" id="19_5texh"]
+[ext_resource type="Texture2D" uid="uid://6p0f8aa4dkr4" path="res://assets/textures/custom/arduino.png" id="21_424hu"]
+[ext_resource type="Texture2D" uid="uid://bvgea0v4w0wfr" path="res://assets/textures/custom/coding1.png" id="22_k8hfc"]
+[ext_resource type="Texture2D" uid="uid://c6i8djtfafkc1" path="res://assets/textures/custom/peter_curve.webp" id="23_0edd5"]
+[ext_resource type="Texture2D" uid="uid://wlyjeud1p0d6" path="res://assets/textures/custom/mate_on_arduino.png" id="24_h3u2a"]
+[ext_resource type="Texture2D" uid="uid://cuhcdyssbnney" path="res://assets/textures/custom/mav.png" id="26_s1afp"]
+[ext_resource type="Texture2D" uid="uid://pok5ddpqftfs" path="res://assets/textures/custom/peters_pizza.jpg" id="27_axaon"]
+[ext_resource type="Texture2D" uid="uid://cd1vklngjbt20" path="res://assets/textures/custom/gyilkos.jpg" id="28_mvwaf"]
+[ext_resource type="Texture2D" uid="uid://ch6oyqryajwpt" path="res://assets/textures/custom/geci.jpg" id="28_uld3b"]
+[ext_resource type="Texture2D" uid="uid://baea0ucuxhqg8" path="res://assets/textures/custom/baross.png" id="29_6aqu1"]
+[ext_resource type="Texture2D" uid="uid://cc0s1emdtl740" path="res://assets/textures/custom/gildedguy.jpg" id="31_237ev"]
+[ext_resource type="Texture2D" uid="uid://dgr01xm7j32in" path="res://assets/textures/custom/gildedguy_char.png" id="32_lbddm"]
+[ext_resource type="Texture2D" uid="uid://cos68xreg01m1" path="res://assets/textures/custom/rick.jpg" id="33_3mj0h"]
+[ext_resource type="Texture2D" uid="uid://crt2lyhtwttcq" path="res://assets/textures/custom/kaijuno8.jpg" id="33_w2d0v"]
+[ext_resource type="Texture2D" uid="uid://dteoup5xlbj7j" path="res://assets/textures/custom/linus.webp" id="34_ulda5"]
+[ext_resource type="Texture2D" uid="uid://dnvg4myjs738u" path="res://assets/textures/custom/linus2.jpg" id="36_wcyxn"]
+[ext_resource type="Texture2D" uid="uid://drtj0l5b7uy5e" path="res://assets/textures/custom/lockwood2.jpg" id="37_gtjev"]
+[ext_resource type="Texture2D" uid="uid://crspjk8136k13" path="res://assets/textures/custom/magyar.png" id="37_j248k"]
+[ext_resource type="Texture2D" uid="uid://qgjkb6bc166a" path="res://assets/textures/custom/rickandmorty2.jpg" id="39_2og5x"]
+[ext_resource type="Texture2D" uid="uid://cexgduxq054yc" path="res://assets/textures/custom/morgo.png" id="40_efv5c"]
+[ext_resource type="Script" uid="uid://cyr0ald71rq82" path="res://trenchbroom/maps/museum/exit.gd" id="40_f3k1h"]
+[ext_resource type="AudioStream" uid="uid://u2pwac0lsw75" path="res://assets/sounds/music/piano.mp3" id="46_efv5c"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_wjrkx"]
+sky_top_color = Color(0.06297354, 0.32833648, 0.67616934, 1)
+sky_horizon_color = Color(0.51111174, 0.75574887, 0.99999946, 1)
+sky_curve = 0.6211586
+ground_bottom_color = Color(0, 0, 0, 1)
+ground_horizon_color = Color(0.50980395, 0.75686276, 1, 1)
+
+[sub_resource type="Sky" id="Sky_efv5c"]
+sky_material = SubResource("ProceduralSkyMaterial_wjrkx")
+
+[sub_resource type="Environment" id="Environment_uq0sl"]
+background_mode = 2
+sky = SubResource("Sky_efv5c")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kv3xr"]
+size = Vector3(1000, 1, 1000)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_uq0sl"]
+size = Vector2(1000, 1000)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g2j2c"]
+albedo_texture = ExtResource("1_wjrkx")
+uv1_scale = Vector3(100, 100, 100)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_xtmt7"]
+size = Vector2(1000, 30)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ayquo"]
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("2_841aa")
+uv1_scale = Vector3(27.14, -1, 1)
+uv1_offset = Vector3(0.165, 0, 0)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_g2j2c"]
+size = Vector2(450, 30)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wlebb"]
+load_path = "res://.godot/imported/forest_clean.png-9fb1e44ed4d364c2f5a3cf05db650e0d.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uq0sl"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_texture = SubResource("CompressedTexture2D_wlebb")
+uv1_scale = Vector3(13.25, -1, 1)
+uv1_offset = Vector3(0.165, 0, 0)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_uhnu8"]
+size = Vector2(430.66, 30)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6e6s"]
+albedo_texture = ExtResource("4_g2j2c")
+uv1_scale = Vector3(0.115, 5.935, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fjo3w"]
+albedo_color = Color(0, 0.27450982, 1, 1)
+
+[sub_resource type="Animation" id="Animation_dg0v5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(257.52048, -0.02, 63.92401)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../Station/StationCam:current")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Locomotive:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(28.507837, 5.438598, 11.566313)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Locomotive:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 3.1415925, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Locomotive/AudioStreamPlayer3D:playing")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_efv5c"]
+resource_name = "arrive"
+length = 12.045
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../Station/StationCam:current")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Locomotive:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(232.39487, 5.438598, 11.566284)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Locomotive:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 3.1415925, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 8.989299, 11.969794),
+"transitions": PackedFloat32Array(0.20306318, 4, 1),
+"update": 0,
+"values": [Vector3(533.72266, -0.02, 63.92401), Vector3(283.50482, -0.02, 63.92401), Vector3(283.50482, -0.02, 63.92401)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Locomotive/AudioStreamPlayer3D:playing")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_qegrj"]
+resource_name = "depart"
+length = 12.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 12),
+"transitions": PackedFloat32Array(4.141059, 1),
+"update": 0,
+"values": [Vector3(257.52048, -0.02, 63.92401), Vector3(533.72266, -0.02, 63.92401)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dg0v5"]
+_data = {
+&"RESET": SubResource("Animation_dg0v5"),
+&"arrive": SubResource("Animation_efv5c"),
+&"depart": SubResource("Animation_qegrj")
+}
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3galn"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_ppe3c"]
+resource_name = "Lights"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../OtherNodes/LightsSFX:playing")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MeshInstance3D:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.16666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../Lights:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.16),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_57ln0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../WorldEnvironment:environment:sky:sky_material:sky_top_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.06297354, 0.32833648, 0.67616934, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../WorldEnvironment:environment:sky:sky_material:sky_horizon_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.51111174, 0.75574887, 0.99999946, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../DirectionalLight3D:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../OtherNodes/LightsSFX:playing")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("MeshInstance3D:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("../Lights:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_j67rf"]
+resource_name = "shadow"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../WorldEnvironment:environment:sky:sky_material:sky_top_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33333337),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.06297354, 0.32833648, 0.67616934, 1), Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../WorldEnvironment:environment:sky:sky_material:sky_horizon_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.33333337),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.51111174, 0.75574887, 0.99999946, 1), Color(0, 0, 0, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../DirectionalLight3D:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.19999999),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_57ln0"]
+_data = {
+&"Lights": SubResource("Animation_ppe3c"),
+&"RESET": SubResource("Animation_57ln0"),
+&"shadow": SubResource("Animation_j67rf")
+}
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b32vo"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("14_r5e63")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_b32vo")
+size = Vector2(16, 8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nukep"]
+shading_mode = 0
+albedo_texture = ExtResource("15_b32vo")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_w6e6s"]
+material = SubResource("StandardMaterial3D_nukep")
+size = Vector2(10, 10)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kv3xr"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_56h3n"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kv3xr"]
+size = Vector3(1, 2.852539, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wjjkp"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("16_56h3n")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_w6e6s"]
+material = SubResource("StandardMaterial3D_wjjkp")
+size = Vector2(0.87, 1.17)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5texh"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("17_oyjsu")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_424hu"]
+material = SubResource("StandardMaterial3D_5texh")
+size = Vector2(6.16, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_efv5c"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("18_5r17p")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_wlebb"]
+material = SubResource("StandardMaterial3D_efv5c")
+size = Vector2(1.825, 3.38)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_424hu"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("19_5texh")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_k8hfc"]
+material = SubResource("StandardMaterial3D_424hu")
+size = Vector2(2.54, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oyjsu"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("18_ks2va")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_5texh"]
+material = SubResource("StandardMaterial3D_oyjsu")
+size = Vector2(2.79, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k8hfc"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("21_424hu")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_5r17p"]
+material = SubResource("StandardMaterial3D_k8hfc")
+size = Vector2(1.55, 1.17)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5r17p"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("22_k8hfc")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_0edd5"]
+material = SubResource("StandardMaterial3D_5r17p")
+size = Vector2(6.16, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h3u2a"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("23_0edd5")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_s1afp"]
+material = SubResource("StandardMaterial3D_h3u2a")
+size = Vector2(5.815, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s1afp"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("24_h3u2a")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_uld3b"]
+material = SubResource("StandardMaterial3D_s1afp")
+size = Vector2(2.285, 3.5)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_axaon"]
+material = ExtResource("17_wjjkp")
+size = Vector2(5.495, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_axaon"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("26_s1afp")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_uld3b"]
+material = SubResource("StandardMaterial3D_axaon")
+size = Vector2(1.165, 1.17)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uld3b"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("27_axaon")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_mvwaf"]
+material = SubResource("StandardMaterial3D_uld3b")
+size = Vector2(2, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6aqu1"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("28_mvwaf")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_237ev"]
+material = SubResource("StandardMaterial3D_6aqu1")
+size = Vector2(1.895, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_237ev"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("29_6aqu1")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_lbddm"]
+material = SubResource("StandardMaterial3D_237ev")
+size = Vector2(6.24, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mvwaf"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("28_uld3b")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_6aqu1"]
+material = SubResource("StandardMaterial3D_mvwaf")
+size = Vector2(3.535, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lbddm"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("31_237ev")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_3mj0h"]
+material = SubResource("StandardMaterial3D_lbddm")
+size = Vector2(1.275, 1.82)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3mj0h"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("32_lbddm")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_w2d0v"]
+material = SubResource("StandardMaterial3D_3mj0h")
+size = Vector2(5.75, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ulda5"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("33_w2d0v")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_wcyxn"]
+material = SubResource("StandardMaterial3D_ulda5")
+size = Vector2(2.77, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wcyxn"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("34_ulda5")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_j248k"]
+material = SubResource("StandardMaterial3D_wcyxn")
+size = Vector2(3.61, 4.56)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w2d0v"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("33_3mj0h")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ulda5"]
+material = SubResource("StandardMaterial3D_w2d0v")
+size = Vector2(2.405, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j248k"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("36_wcyxn")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_gtjev"]
+material = SubResource("StandardMaterial3D_j248k")
+size = Vector2(1.845, 1.82)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2og5x"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("37_gtjev")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_f3k1h"]
+material = SubResource("StandardMaterial3D_2og5x")
+size = Vector2(1.845, 1.82)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gtjev"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("37_j248k")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_2og5x"]
+material = SubResource("StandardMaterial3D_gtjev")
+size = Vector2(1.845, 1.82)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f3k1h"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("39_2og5x")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_efv5c"]
+material = SubResource("StandardMaterial3D_f3k1h")
+size = Vector2(1.41, 1.82)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1pvyv"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wlebb"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("40_efv5c")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_fjo3w"]
+material = SubResource("StandardMaterial3D_wlebb")
+size = Vector2(1.875, 2.895)
+
+[node name="Museum" type="Node3D" unique_id=50798613]
+script = ExtResource("1_uhnu8")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=53569726]
+environment = SubResource("Environment_uq0sl")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=30590846]
+transform = Transform3D(1, 0, 0, 0, 0.17165339, 0.98515743, 0, -0.98515743, 0.17165339, 0, 0, 0)
+light_color = Color(0.7792914, 0.7792914, 0.7792913, 1)
+shadow_enabled = true
+directional_shadow_max_distance = 1.0
+
+[node name="Player" parent="." unique_id=580702867 instance=ExtResource("1_xtmt7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.550964, 4.242466, -329.07516)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=688315410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -388.93)
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=668865574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.56343746, 0)
+shape = SubResource("BoxShape3D_kv3xr")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="Ground" type="MeshInstance3D" parent="StaticBody3D" unique_id=1320655318]
+mesh = SubResource("PlaneMesh_uq0sl")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_g2j2c")
+
+[node name="Environtment" type="Node3D" parent="." unique_id=1687043331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -388.93)
+
+[node name="Forest" type="Node3D" parent="Environtment" unique_id=160490201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 388.93)
+
+[node name="BACKGROUND" type="MeshInstance3D" parent="Environtment/Forest" unique_id=1645748920]
+transform = Transform3D(1, 0, 0, 0, -0.112041235, 0.9937036, 0, -0.9937036, -0.112041235, 0, 14.019333, -355.78235)
+mesh = SubResource("PlaneMesh_xtmt7")
+surface_material_override/0 = SubResource("StandardMaterial3D_ayquo")
+
+[node name="BACKGROUND2" type="MeshInstance3D" parent="Environtment/Forest" unique_id=1168097169]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -208.2333, 14.019333, -319.59808)
+mesh = SubResource("PlaneMesh_g2j2c")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_uq0sl")
+
+[node name="BACKGROUND3" type="MeshInstance3D" parent="Environtment/Forest" unique_id=1786593711]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, 0.9999999, 0, -0.9999999, -4.3711385e-08, 275.0797, 14.019333, -319.59808)
+mesh = SubResource("PlaneMesh_g2j2c")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_uq0sl")
+
+[node name="BACKGROUND4" type="MeshInstance3D" parent="Environtment/Forest" unique_id=974723425]
+transform = Transform3D(-4.371139e-08, 0.9999999, 4.371138e-08, 0, -4.371138e-08, 0.9999999, 1, 4.3711385e-08, 1.9106853e-15, 50.082, 14.019, -104.272)
+mesh = SubResource("PlaneMesh_uhnu8")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_uq0sl")
+
+[node name="BACKGROUND5" type="MeshInstance3D" parent="Environtment/Forest" unique_id=1173566190]
+transform = Transform3D(-4.371139e-08, 0.9999999, 4.371138e-08, 0, -4.371138e-08, 0.9999999, 1, 4.3711385e-08, 1.9106853e-15, 16.73103, 14.019, -104.272)
+mesh = SubResource("PlaneMesh_uhnu8")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_uq0sl")
+
+[node name="Tracks" type="Node3D" parent="Environtment" unique_id=646505759]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -424.782, 0.330091, 52.39135)
+
+[node name="TracksWothPoles" parent="Environtment/Tracks" unique_id=73044225 instance=ExtResource("3_841aa")]
+
+[node name="TracksWothPoles2" parent="Environtment/Tracks" unique_id=1321480266 instance=ExtResource("3_841aa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -145.98376, 0, -1.5258789e-05)
+
+[node name="TracksWothPoles3" parent="Environtment/Tracks" unique_id=900520365 instance=ExtResource("3_841aa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -292.09314, 0, -3.0517578e-05)
+
+[node name="TracksWothPoles4" parent="Environtment/Tracks" unique_id=2051602258 instance=ExtResource("3_841aa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -438.26154, 0, -4.196167e-05)
+
+[node name="TracksWothPoles5" parent="Environtment/Tracks" unique_id=323275971 instance=ExtResource("3_841aa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -584.1836, 0, -6.1035156e-05)
+
+[node name="TracksWothPoles6" parent="Environtment/Tracks" unique_id=1629112893 instance=ExtResource("3_841aa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -730.4999, 0, -7.6293945e-05)
+
+[node name="TracksWothPoles7" parent="Environtment/Tracks" unique_id=226203702 instance=ExtResource("3_841aa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -877.0704, 0, -8.773804e-05)
+
+[node name="Station" type="Node3D" parent="Environtment" unique_id=1484292438]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Environtment/Station" unique_id=406910651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.80493, 0.7830334, 58.69501)
+use_collision = true
+collision_mask = 0
+size = Vector3(169.71814, 1.9262695, 7.150818)
+material = SubResource("StandardMaterial3D_w6e6s")
+
+[node name="StationCam" type="Camera3D" parent="Environtment/Station" unique_id=1918017148]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 18.845, 11.04, 61.549)
+
+[node name="Board2" type="CSGBox3D" parent="Environtment/Station" unique_id=2145641870]
+transform = Transform3D(-1, 0, -1.1920929e-07, 0, 1, 0, 1.1920929e-07, 0, -1, 73.05763, 4.663027, 61.312775)
+size = Vector3(0.2241211, 6.775818, 0.38293457)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="Environtment/Station/Board2" unique_id=152859710]
+transform = Transform3D(1, 0, 0, 0, 2.003047, 0, 0, 0, 1, 0.120532036, 3.26579, 0.039188385)
+size = Vector3(0.12792969, 0.5332031, 4.2348633)
+material = SubResource("StandardMaterial3D_fjo3w")
+
+[node name="Label3D" type="Label3D" parent="Environtment/Station/Board2/CSGBox3D10" unique_id=186614417]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.06570339, 0, 0)
+modulate = Color(1, 1, 0, 1)
+text = "Dunci's museum"
+font = ExtResource("7_wlebb")
+font_size = 68
+
+[node name="TRAIN" type="Node3D" parent="Environtment" unique_id=2095011182]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 257.52048, -0.02, 63.92401)
+
+[node name="IcTrainOnlyOutside" parent="Environtment/TRAIN" unique_id=440518592 instance=ExtResource("6_u3se8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 195.12225, 5.1758094, 11.50077)
+
+[node name="IcTrainOnlyOutside2" parent="Environtment/TRAIN" unique_id=1602265198 instance=ExtResource("6_u3se8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 152.00328, 5.1758094, 11.50077)
+
+[node name="IcTrainOnlyOutside3" parent="Environtment/TRAIN" unique_id=1989155755 instance=ExtResource("6_u3se8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 108.89017, 5.1758094, 11.50077)
+
+[node name="IcTrainOnlyOutside4" parent="Environtment/TRAIN" unique_id=1250319461 instance=ExtResource("5_xtmt7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.79773, 5.1758094, 11.50077)
+
+[node name="Locomotive" parent="Environtment/TRAIN" unique_id=813658290 instance=ExtResource("8_qegrj")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 28.507837, 5.438598, 11.566313)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Environtment/TRAIN/Locomotive" unique_id=1043577852]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, 0, 0)
+stream = ExtResource("9_dg0v5")
+volume_db = 6.5
+autoplay = true
+max_distance = 1112.43
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Environtment/TRAIN" unique_id=1280813688]
+libraries/ = SubResource("AnimationLibrary_dg0v5")
+autoplay = &"depart"
+
+[node name="MUSEUM" type="CSGBox3D" parent="." unique_id=1899133400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.333, 28.24139, 186.55066)
+use_collision = true
+collision_mask = 0
+size = Vector3(72.81445, 57.862213, 151.36987)
+
+[node name="Lights" type="Node3D" parent="MUSEUM" unique_id=453993064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.333, -28.24139, -186.55066)
+visible = false
+
+[node name="MainHall" type="SpotLight3D" parent="MUSEUM/Lights" unique_id=74684149]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 35.333, 24.963985, 123.22824)
+light_energy = 6.976
+light_specular = 0.886
+spot_range = 82.718
+spot_attenuation = 0.0
+spot_angle = 89.99
+
+[node name="Hall1" type="SpotLight3D" parent="MUSEUM/Lights" unique_id=2007129825]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 35.333, 18.116817, 152.96503)
+light_energy = 6.976
+light_specular = 0.886
+spot_range = 82.718
+spot_attenuation = 0.0
+spot_angle = 89.99
+
+[node name="Hall4" type="SpotLight3D" parent="MUSEUM/Lights" unique_id=1273565972]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 35.333, 18.116817, 198.86417)
+light_energy = 6.976
+light_specular = 0.886
+spot_range = 82.718
+spot_attenuation = 0.0
+spot_angle = 89.99
+
+[node name="MainHall" type="CSGBox3D" parent="MUSEUM" unique_id=1532571790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -15.8709755, -63.32242)
+operation = 2
+size = Vector3(30.986328, 24.64502, 21.160889)
+material = SubResource("StandardMaterial3D_3galn")
+script = ExtResource("12_j67rf")
+
+[node name="Maindoor" type="CSGBox3D" parent="MUSEUM/MainHall" unique_id=1255814453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -9.829601, -11.473412)
+size = Vector3(4, 5, 2.055)
+
+[node name="Door" parent="MUSEUM/MainHall/Maindoor" unique_id=1263908281 instance=ExtResource("12_3galn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.9871173, 0)
+
+[node name="MainHallAnimPlayer" type="AnimationPlayer" parent="MUSEUM/MainHall" unique_id=1158598341]
+libraries/ = SubResource("AnimationLibrary_57ln0")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/MainHall" unique_id=1095762249]
+transform = Transform3D(-1, -8.742277e-08, 3.8213705e-15, 0, -4.3711385e-08, -0.99999994, 8.742278e-08, -0.99999994, 4.3711385e-08, 0, 3.2788124, 10.522232)
+visible = false
+mesh = SubResource("PlaneMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/MainHall/MeshInstance3D" unique_id=1955636598]
+transform = Transform3D(1, 1.4210855e-14, -1.2705494e-21, 0, 0.9999998, 3.5527137e-15, 0, -3.5527137e-15, 0.9999998, 0, 0, 10.399383)
+mesh = SubResource("PlaneMesh_w6e6s")
+
+[node name="Exhibit1" type="CSGBox3D" parent="MUSEUM" unique_id=32543383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.790039, -22.718143, -42.109497)
+operation = 2
+size = Vector3(14.4609375, 10.919983, 18.312775)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Door" type="CSGBox3D" parent="MUSEUM/Exhibit1" unique_id=1811063147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7039185, -3.4457917, -9.770569)
+size = Vector3(3, 4, 2.938)
+material = SubResource("StandardMaterial3D_56h3n")
+
+[node name="Door" parent="MUSEUM/Exhibit1/Door" unique_id=1374919258 instance=ExtResource("12_3galn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.077424, 0)
+
+[node name="Podium" type="MeshInstance3D" parent="MUSEUM/Exhibit1" unique_id=1653238811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.1117897, 0)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit1/Podium" unique_id=1280227519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0161335, 0)
+mesh = SubResource("QuadMesh_w6e6s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit1" unique_id=754590586]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 7.2253647, -2.4253488, -4.2719727)
+mesh = SubResource("PlaneMesh_424hu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="MUSEUM/Exhibit1" unique_id=878588071]
+transform = Transform3D(1.3113416e-07, 1, -3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, 1.3113416e-07, 4.371139e-08, -7.2290955, -3.728314, -4.2719727)
+mesh = SubResource("PlaneMesh_wlebb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="MUSEUM/Exhibit1" unique_id=174270407]
+transform = Transform3D(1.3113416e-07, 1, -3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, 1.3113416e-07, 4.371139e-08, -7.156349, -3.728314, 4.599228)
+mesh = SubResource("PlaneMesh_k8hfc")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MUSEUM/Exhibit1" unique_id=559082362]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 7.2253647, -2.4253488, 5.0649567)
+mesh = SubResource("PlaneMesh_5texh")
+
+[node name="Exhibit2" type="CSGBox3D" parent="MUSEUM" unique_id=1833120129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.790039, -22.718143, -22.667236)
+operation = 2
+size = Vector3(14.4609375, 10.919983, 18.312775)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Door" type="CSGBox3D" parent="MUSEUM/Exhibit2" unique_id=1828790364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7039185, -3.4457917, -9.770569)
+size = Vector3(3, 4, 2.938)
+material = SubResource("StandardMaterial3D_56h3n")
+
+[node name="Door" parent="MUSEUM/Exhibit2/Door" unique_id=875715284 instance=ExtResource("12_3galn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.077424, 0)
+
+[node name="Podium" type="MeshInstance3D" parent="MUSEUM/Exhibit2" unique_id=651747348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.1117897, 0)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit2/Podium" unique_id=2065863089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0161335, 0)
+mesh = SubResource("QuadMesh_5r17p")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit2" unique_id=1531876351]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 7.2253647, -2.4253488, -4.2719727)
+mesh = SubResource("PlaneMesh_0edd5")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="MUSEUM/Exhibit2" unique_id=2126612993]
+transform = Transform3D(1.3113416e-07, 1, -3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, 1.3113416e-07, 4.371139e-08, -7.156349, -2.9104693, -4.2719727)
+mesh = SubResource("PlaneMesh_s1afp")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="MUSEUM/Exhibit2" unique_id=1822511669]
+transform = Transform3D(1.3113416e-07, 1, -3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, 1.3113416e-07, 4.371139e-08, -7.156349, -2.9352024, 4.599228)
+mesh = SubResource("PlaneMesh_uld3b")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MUSEUM/Exhibit2" unique_id=752479479]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 7.2253647, -2.4253488, 5.0649567)
+mesh = SubResource("PlaneMesh_axaon")
+
+[node name="Exhibit3" type="CSGBox3D" parent="MUSEUM" unique_id=241013583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.790039, -22.718143, -2.9354248)
+operation = 2
+size = Vector3(14.4609375, 10.919983, 18.312775)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Door" type="CSGBox3D" parent="MUSEUM/Exhibit3" unique_id=93103530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7039185, -3.4457917, -9.770569)
+size = Vector3(3, 4, 2.938)
+material = SubResource("StandardMaterial3D_56h3n")
+
+[node name="Door" parent="MUSEUM/Exhibit3/Door" unique_id=1159553858 instance=ExtResource("12_3galn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.077424, 0)
+
+[node name="Podium" type="MeshInstance3D" parent="MUSEUM/Exhibit3" unique_id=12537535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.1117897, 0)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit3/Podium" unique_id=763930267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0161335, 0)
+mesh = SubResource("QuadMesh_uld3b")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit3" unique_id=1138565944]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 7.2253647, -3.3833508, -4.2719727)
+mesh = SubResource("PlaneMesh_mvwaf")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="MUSEUM/Exhibit3" unique_id=1075057196]
+transform = Transform3D(1.3113416e-07, 1, -3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, 1.3113416e-07, 4.371139e-08, -7.156349, -3.3650043, -4.2719727)
+mesh = SubResource("PlaneMesh_237ev")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="MUSEUM/Exhibit3" unique_id=137940019]
+transform = Transform3D(1.3113416e-07, 1, -3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, 1.3113416e-07, 4.371139e-08, -7.156349, -3.3104541, 4.599228)
+mesh = SubResource("PlaneMesh_lbddm")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MUSEUM/Exhibit3" unique_id=318805065]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 7.2253647, -3.2594538, 5.0649567)
+mesh = SubResource("PlaneMesh_6aqu1")
+
+[node name="Exhibit4" type="CSGBox3D" parent="MUSEUM" unique_id=1326226992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.790039, -22.718143, 17.277222)
+operation = 2
+size = Vector3(14.4609375, 10.919983, 18.312775)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Door" type="CSGBox3D" parent="MUSEUM/Exhibit4" unique_id=1146172047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7039185, -3.4457917, -9.770569)
+size = Vector3(3, 4, 2.938)
+material = SubResource("StandardMaterial3D_56h3n")
+
+[node name="Door" parent="MUSEUM/Exhibit4/Door" unique_id=117386611 instance=ExtResource("12_3galn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.077424, 0)
+
+[node name="Podium" type="MeshInstance3D" parent="MUSEUM/Exhibit4" unique_id=358324024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.1117897, 0)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit4/Podium" unique_id=1018142854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4007297, 0)
+mesh = SubResource("QuadMesh_3mj0h")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit4" unique_id=87296532]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 7.2253647, -3.3833508, -4.2719727)
+mesh = SubResource("PlaneMesh_w2d0v")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="MUSEUM/Exhibit4" unique_id=381793731]
+transform = Transform3D(1.3113416e-07, 1, -3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, 1.3113416e-07, 4.371139e-08, -7.156349, -3.3650043, -4.2719727)
+mesh = SubResource("PlaneMesh_wcyxn")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="MUSEUM/Exhibit4" unique_id=1428843325]
+transform = Transform3D(1.3113416e-07, 1, -3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, 1.3113416e-07, 4.371139e-08, -7.156349, -2.9747398, 4.599228)
+mesh = SubResource("PlaneMesh_j248k")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MUSEUM/Exhibit4" unique_id=748529621]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 7.2253647, -3.2594538, 5.0649567)
+mesh = SubResource("PlaneMesh_ulda5")
+
+[node name="Exhibit5" type="CSGBox3D" parent="MUSEUM" unique_id=1938461646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.790039, -22.718143, 37.599304)
+operation = 2
+size = Vector3(14.4609375, 10.919983, 18.312775)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Door" type="CSGBox3D" parent="MUSEUM/Exhibit5" unique_id=1770204951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7039185, -3.4457917, -9.770569)
+size = Vector3(3, 4, 2.938)
+material = SubResource("StandardMaterial3D_56h3n")
+
+[node name="Door" parent="MUSEUM/Exhibit5/Door" unique_id=942975674 instance=ExtResource("12_3galn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.077424, 0)
+
+[node name="Podium" type="MeshInstance3D" parent="MUSEUM/Exhibit5" unique_id=1356814263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.66038895, -6.1117897, 8.324326)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit5/Podium" unique_id=663197669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4007297, 0)
+mesh = SubResource("QuadMesh_gtjev")
+
+[node name="Podium3" type="MeshInstance3D" parent="MUSEUM/Exhibit5" unique_id=1753698655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9925919, -6.1117897, 8.324326)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit5/Podium3" unique_id=1939974316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4007297, 0)
+mesh = SubResource("QuadMesh_f3k1h")
+
+[node name="Podium2" type="MeshInstance3D" parent="MUSEUM/Exhibit5" unique_id=2136758782]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5746841, -6.1117897, 8.324326)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit5/Podium2" unique_id=1884885917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4007297, 0)
+mesh = SubResource("QuadMesh_2og5x")
+
+[node name="Podium4" type="MeshInstance3D" parent="MUSEUM/Exhibit5" unique_id=763558139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.843048, -6.1117897, 8.324326)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exhibit5/Podium4" unique_id=1307135569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4007297, 0)
+mesh = SubResource("QuadMesh_efv5c")
+
+[node name="Exit" type="CSGBox3D" parent="MUSEUM" unique_id=232412170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.69875, -26.525955, 44.181335)
+operation = 2
+size = Vector3(12.566528, 3.354126, 2.6037598)
+material = SubResource("StandardMaterial3D_1pvyv")
+script = ExtResource("40_f3k1h")
+
+[node name="Door" type="CSGBox3D" parent="MUSEUM/Exit" unique_id=1413584520]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.7988205, 0.85362625, 0)
+size = Vector3(3, 5.0285034, 2.938)
+material = SubResource("StandardMaterial3D_56h3n")
+
+[node name="Door" parent="MUSEUM/Exit/Door" unique_id=2128917916 instance=ExtResource("12_3galn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.077424, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MUSEUM/Exit" unique_id=266044578]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, -0.278049, 0)
+mesh = SubResource("PlaneMesh_fjo3w")
+
+[node name="OtherNodes" type="Node" parent="." unique_id=245033738]
+script = ExtResource("11_qaq33")
+
+[node name="ArrivedMusic" type="AudioStreamPlayer" parent="OtherNodes" unique_id=2135167491]
+stream = ExtResource("11_dg0v5")
+volume_db = -5.0
+
+[node name="ArrivedTimer" type="Timer" parent="OtherNodes" unique_id=1170910226]
+wait_time = 10.0
+one_shot = true
+autostart = true
+
+[node name="FirstEntrance" type="AudioStreamPlayer" parent="OtherNodes" unique_id=1798461828]
+stream = ExtResource("16_57ln0")
+volume_db = -4.0
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="OtherNodes" unique_id=2018337331]
+stream = ExtResource("17_ppe3c")
+volume_db = -12.0
+
+[node name="LightsSFX" type="AudioStreamPlayer" parent="OtherNodes" unique_id=1041102255]
+stream = ExtResource("18_dv7ul")
+
+[node name="MorgoMusic" type="AudioStreamPlayer" parent="OtherNodes" unique_id=963907002]
+stream = ExtResource("46_efv5c")
+
+[connection signal="animation_finished" from="Environtment/TRAIN/AnimationPlayer" to="MUSEUM/Exit" method="_on_animation_player_animation_finished"]
+[connection signal="body_entered" from="MUSEUM/MainHall/Maindoor/Door/Area3D" to="MUSEUM/MainHall" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="MUSEUM/Exit/Door/Door/Area3D" to="MUSEUM/Exit" method="_on_area_3d_body_entered"]
+[connection signal="timeout" from="OtherNodes/ArrivedTimer" to="OtherNodes" method="_on_arrived_timer_timeout"]
+[connection signal="finished" from="OtherNodes/FirstEntrance" to="OtherNodes" method="_on_first_entrance_finished"]
+
+[editable path="MUSEUM/MainHall/Maindoor/Door"]
+[editable path="MUSEUM/Exit/Door/Door"]

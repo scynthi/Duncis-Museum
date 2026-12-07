@@ -1,75 +1,118 @@
 [gd_scene format=3 uid="uid://i0egmx2er8m3"]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lmg63"]
+[ext_resource type="ArrayOccluder3D" uid="uid://wclegai48313" path="res://assets/models/environment/poles/pole.occ" id="1_pulun"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dy0cx"]
 load_path = "res://.godot/imported/retkes_ablak.png-c070651504a0fd2c96b38a1b95e6c574.s3tc.ctex"
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_afueg"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pulun"]
 transparency = 1
-albedo_texture = SubResource("CompressedTexture2D_lmg63")
+albedo_texture = SubResource("CompressedTexture2D_dy0cx")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fiist"]
-next_pass = SubResource("StandardMaterial3D_afueg")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m54dq"]
+next_pass = SubResource("StandardMaterial3D_pulun")
 albedo_color = Color(0.032533493, 0.2450141, 0, 1)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nag8l"]
+[sub_resource type="BoxMesh" id="BoxMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_m54dq")
+size = Vector3(0.243, 12.746, 1.047)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pulun"]
 load_path = "res://.godot/imported/retkes_ablak.png-c070651504a0fd2c96b38a1b95e6c574.s3tc.ctex"
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_blwwl"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gt06r"]
 transparency = 1
-albedo_texture = SubResource("CompressedTexture2D_nag8l")
+albedo_texture = SubResource("CompressedTexture2D_pulun")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dvsy"]
-next_pass = SubResource("StandardMaterial3D_blwwl")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wlsdo"]
+next_pass = SubResource("StandardMaterial3D_gt06r")
 albedo_color = Color(0.032533493, 0.2450141, 0, 1)
 
-[node name="PoleWithLights" type="Node3D" unique_id=1106392939]
+[sub_resource type="BoxMesh" id="BoxMesh_or5i0"]
+material = SubResource("StandardMaterial3D_wlsdo")
+size = Vector3(1.379, 0.093, 0.76)
 
-[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1892063084]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_m54dq"]
+load_path = "res://.godot/imported/retkes_ablak.png-c070651504a0fd2c96b38a1b95e6c574.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_or5i0"]
+transparency = 1
+albedo_texture = SubResource("CompressedTexture2D_m54dq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i17lj"]
+next_pass = SubResource("StandardMaterial3D_or5i0")
+albedo_color = Color(0.032533493, 0.2450141, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_k8kw3"]
+material = SubResource("StandardMaterial3D_i17lj")
+size = Vector3(5.3847656, 0.093, 0.76)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vo1p8"]
+load_path = "res://.godot/imported/retkes_ablak.png-c070651504a0fd2c96b38a1b95e6c574.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qhem0"]
+transparency = 1
+albedo_texture = SubResource("CompressedTexture2D_vo1p8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1kvge"]
+next_pass = SubResource("StandardMaterial3D_qhem0")
+albedo_color = Color(0.032533493, 0.2450141, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_b6ni0"]
+material = SubResource("StandardMaterial3D_1kvge")
+size = Vector3(4.0615234, 0.093, 0.76)
+
+[node name="Pole" type="Node3D" unique_id=1106392939]
+
+[node name="Pole" type="MeshInstance3D" parent="." unique_id=547400321]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.37841797, 6.3162594, -0.32421875)
-size = Vector3(0.24316406, 12.746094, 1.046875)
-material = SubResource("StandardMaterial3D_fiist")
+mesh = SubResource("BoxMesh_kv3xr")
+skeleton = NodePath("")
 
-[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=79220027]
+[node name="Pole2" type="MeshInstance3D" parent="." unique_id=2129615436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9195869, 6.2743893, -0.32421875)
-size = Vector3(0.24316406, 12.6623535, 1.046875)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_kv3xr")
+skeleton = NodePath("")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=44990504]
+[node name="Connection" type="MeshInstance3D" parent="." unique_id=543717770]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 0.45367432, -0.33112764)
-size = Vector3(1.3789063, 0.09265137, 0.7597656)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_or5i0")
+skeleton = NodePath("")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=839845870]
+[node name="Connection2" type="MeshInstance3D" parent="." unique_id=321435095]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 2.195228, -0.33112764)
-size = Vector3(1.3789063, 0.09265137, 0.7597656)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_or5i0")
+skeleton = NodePath("")
 
-[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=463627105]
+[node name="Connection3" type="MeshInstance3D" parent="." unique_id=460401837]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 3.9442296, -0.33112764)
-size = Vector3(1.3789063, 0.09265137, 0.7597656)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_or5i0")
+skeleton = NodePath("")
 
-[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=1547902364]
+[node name="Connection4" type="MeshInstance3D" parent="." unique_id=1816371819]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 5.22879, -0.33112764)
-size = Vector3(1.3789063, 0.09265137, 0.7597656)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_or5i0")
+skeleton = NodePath("")
 
-[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=1613920259]
+[node name="Connection5" type="MeshInstance3D" parent="." unique_id=210868745]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 6.5219107, -0.33112764)
-size = Vector3(1.3789063, 0.09265137, 0.7597656)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_or5i0")
+skeleton = NodePath("")
 
-[node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=1676886132]
+[node name="Connection6" type="MeshInstance3D" parent="." unique_id=1643851945]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27621293, 8.263464, -0.33112764)
-size = Vector3(1.3789063, 0.09265137, 0.7597656)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_or5i0")
+skeleton = NodePath("")
 
-[node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=1687229454]
+[node name="Connection7" type="MeshInstance3D" parent="." unique_id=1628245781]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2766707, 11.013545, -0.33112764)
-size = Vector3(5.379822, 0.09265137, 0.7597656)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_k8kw3")
+skeleton = NodePath("")
 
-[node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=1941884164]
+[node name="Connection8" type="MeshInstance3D" parent="." unique_id=1319071642]
 transform = Transform3D(0.74649847, -0.66538715, 0, 0.66538715, 0.74649847, 0, 0, 0, 1, 2.4654992, 9.659997, -0.33112764)
-size = Vector3(4.0781784, 0.09265137, 0.7597656)
-material = SubResource("StandardMaterial3D_7dvsy")
+mesh = SubResource("BoxMesh_b6ni0")
+skeleton = NodePath("")
+
+[node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=1975403635]
+occluder = ExtResource("1_pulun")

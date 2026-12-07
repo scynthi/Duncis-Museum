@@ -4,5 +4,6 @@
 resource_name = "EQ21"
 
 [resource]
+bus/0/volume_db = 0.06726074
 bus/0/effect/0/effect = SubResource("AudioEffectEQ21_j3pel")
 bus/0/effect/0/enabled = false

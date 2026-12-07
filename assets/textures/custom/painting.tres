@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d042nhe6muw8r"]
+
+[ext_resource type="Texture2D" uid="uid://caj6iivd2oa3w" path="res://assets/textures/custom/mate_curve.png" id="1_rp0d1"]
+
+[resource]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("1_rp0d1")

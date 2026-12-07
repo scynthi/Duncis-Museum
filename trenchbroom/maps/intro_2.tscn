@@ -11,9 +11,12 @@
 [ext_resource type="PackedScene" uid="uid://ch7pbh8nce686" path="res://assets/models/trains/ic_train/ic_train_second_outside.tscn" id="8_75q87"]
 [ext_resource type="PackedScene" uid="uid://dh0hw6h7kfbag" path="res://assets/models/trains/ic_train/ic_train_first_outside.tscn" id="9_duj6b"]
 [ext_resource type="PackedScene" uid="uid://857aw5v2f35u" path="res://assets/models/trains/ic_train/locomotive.tscn" id="10_qsvue"]
-[ext_resource type="AudioStream" uid="uid://dugl46u4vtpeg" path="res://assets/sounds/music/champs elysees edited.mp3" id="11_duj6b"]
+[ext_resource type="AudioStream" uid="uid://cnbf1hqful43a" path="res://assets/sounds/music/chapms elysees edited.mp3" id="11_duj6b"]
 [ext_resource type="AudioStream" uid="uid://rdyxalxum33k" path="res://assets/sounds/music/szili_megy.mp3" id="12_yij6d"]
 [ext_resource type="FontFile" uid="uid://7htxca65mquu" path="res://assets/ui_assets/fonts/vcr_osd_mono.ttf" id="13_322dn"]
+[ext_resource type="Texture2D" uid="uid://crr6vl32h2fu6" path="res://assets/textures/custom/asphalt.jpg" id="14_3wy5c"]
+[ext_resource type="Texture2D" uid="uid://cc3gqgod6udvb" path="res://assets/textures/custom/lazar.png" id="15_774cy"]
+[ext_resource type="PackedScene" uid="uid://bbcb2xtu8mvrd" path="res://assets/models/environment/lights/lights.tscn" id="15_u3yxn"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_exo4l"]
 sky_top_color = Color(0.11526693, 0.14677623, 0.18874761, 1)
@@ -22,19 +25,19 @@ sky_curve = 0.6211586
 ground_bottom_color = Color(0, 0, 0, 1)
 ground_horizon_color = Color(0, 0, 0, 1)
 
-[sub_resource type="Sky" id="Sky_hrvn7"]
+[sub_resource type="Sky" id="Sky_u3yxn"]
 sky_material = SubResource("ProceduralSkyMaterial_exo4l")
 
 [sub_resource type="Environment" id="Environment_j0n8l"]
 background_mode = 2
-sky = SubResource("Sky_hrvn7")
+sky = SubResource("Sky_u3yxn")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_ny4ty"]
-size = Vector2(1000, 200)
+size = Vector2(9000, 200)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_52h83"]
 albedo_texture = ExtResource("1_iwwpu")
-uv1_scale = Vector3(100, 100, 100)
+uv1_scale = Vector3(200.335, 11.475, 100)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_j0n8l"]
 size = Vector2(1000, 30)
@@ -46,8 +49,152 @@ albedo_texture = ExtResource("2_exo4l")
 uv1_scale = Vector3(27.14, -1, 1)
 uv1_offset = Vector3(0.165, 0, 0)
 
+[sub_resource type="PlaneMesh" id="PlaneMesh_u3yxn"]
+size = Vector2(5000, 30)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_u3yxn"]
+load_path = "res://.godot/imported/forest_clean.png-9fb1e44ed4d364c2f5a3cf05db650e0d.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_470ik"]
+transparency = 1
+cull_mode = 2
+albedo_texture = SubResource("CompressedTexture2D_u3yxn")
+uv1_scale = Vector3(79.225, -1, 1)
+uv1_offset = Vector3(0.165, 0, 0)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3wy5c"]
 albedo_color = Color(0, 0.27450982, 1, 1)
+
+[sub_resource type="Curve" id="Curve_774cy"]
+_data = [Vector2(0.035502955, 0.79775286), 0.0, 0.0, 0, 0, Vector2(1, 0.078651786), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_470ik"]
+curve = SubResource("Curve_774cy")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_u3yxn"]
+angle_min = -27.79999
+angle_max = 69.60001
+spread = 180.0
+initial_velocity_max = 19.32
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_470ik")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2h883"]
+shading_mode = 0
+albedo_color = Color(1, 0.7019608, 0, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_470ik"]
+material = SubResource("StandardMaterial3D_2h883")
+
+[sub_resource type="Skin" id="Skin_lnt14"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_470ik"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lnt14"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_322dn"]
+albedo_texture = ExtResource("14_3wy5c")
+uv1_scale = Vector3(-1.365, 2.36, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_322dn")
+size = Vector3(16.079117, 1, 100.47949)
+
+[sub_resource type="Animation" id="Animation_u3yxn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CenterContainer/TextureRect:custom_minimum_size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CenterContainer:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_774cy"]
+resource_name = "spin_lazar"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CenterContainer/TextureRect:custom_minimum_size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.6333333),
+"transitions": PackedFloat32Array(3.1383355, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(2000, 2000)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CenterContainer:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 12.566370614359172]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_u3yxn"]
+_data = {
+&"RESET": SubResource("Animation_u3yxn"),
+&"spin_lazar": SubResource("Animation_774cy")
+}
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nukep"]
+albedo_texture = ExtResource("14_3wy5c")
+uv1_scale = Vector3(9.34, 0.585, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_w6e6s"]
+material = SubResource("StandardMaterial3D_nukep")
+size = Vector3(93.64789, 2.2977295, 16.438416)
 
 [sub_resource type="Animation" id="Animation_duj6b"]
 length = 0.001
@@ -87,10 +234,166 @@ tracks/2/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Environment/Atjaro/AtjaroCam:current")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Environment/TRAIN/IcTrainOnlyOutside4/GPUParticles3D:emitting")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Environment/TRAIN/IcTrainOnlyOutside4/GPUParticles3D2:emitting")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Environment/TRAIN/Locomotive/AudioStreamPlayer3D:playing")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Environment/TRAIN/LocomotiveCam:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("WorldEnvironment:environment:sky:sky_material:sky_horizon_color")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.1766454, 0.107065775, 2.4065375e-08, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("WorldEnvironment:environment:sky:sky_material:sky_top_color")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.11526693, 0.14677623, 0.18874761, 1)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Environment/TRAIN/LocomotiveCam:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(30.79184, 8.482302, -18.854038)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("BasicCam:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(8.51, 8.92, -39.4)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("BasicCam:rotation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Environment/Nyíregyháza:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Environment/Atjaro:visible")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Environment/TRAIN/LocomotiveCam/MeshInstance3D:surface_material_override/0:albedo_color")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_75q87"]
 resource_name = "traveling"
-length = 30.0
+length = 135.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -98,10 +401,10 @@ tracks/0/path = NodePath("Environment/TRAIN:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 3.4, 6.0234857, 9.02451, 11.982663, 14.983688),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 3.4, 6.0234857, 13.026591, 19.833334, 24.250841, 26.208395, 38.733334, 39.133335, 105.73333, 106.433334, 112.23333, 118.6, 125.04195, 131.03334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 0.40612617, 3.999999, 2.143547, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Vector3(286.27887, 0, 0), Vector3(29.289001, 0, 0), Vector3(-249.89603, 0, 0), Vector3(-507.42255, 0, 0), Vector3(-728.6752, 0, 0), Vector3(-981.47754, 0, 0)]
+"values": [Vector3(286.27887, 0, 0), Vector3(29.289001, 0, 0), Vector3(-249.89603, 0, 0), Vector3(-842.84094, 0, 0), Vector3(-950.82733, 0, 0), Vector3(-1388.2614, 0, 0), Vector3(-1596.9862, 0, 0), Vector3(-2194.6003, 0, 0), Vector3(-2193.7786, 0, 0), Vector3(-2193.7786, 0, 0), Vector3(-2082.965, 0, 0), Vector3(-2552.829, 0, 0), Vector3(-3315.7168, 0, 0), Vector3(-3498.6753, 0, 0), Vector3(-4080.264, 0, 0)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -110,10 +413,10 @@ tracks/1/path = NodePath("BasicCam:current")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 105.53333),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [true]
+"values": [true, true]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -122,10 +425,198 @@ tracks/2/path = NodePath("Environment/TRAIN/LocomotiveCam:current")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(7.0095367),
+"times": PackedFloat32Array(7.0095367, 19.933332, 111.86667, 125),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [true, true, true, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Environment/Atjaro/AtjaroCam:current")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(13.033334),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
+}
+tracks/4/type = "animation"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Environment/Atjaro/AtjaroCam/Control/AnimationPlayer")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": PackedStringArray("spin_lazar"),
+"times": PackedFloat32Array(19)
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Environment/TRAIN/IcTrainOnlyOutside4/GPUParticles3D:emitting")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(26.274817, 37.442917),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Environment/TRAIN/IcTrainOnlyOutside4/GPUParticles3D2:emitting")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(26.274817, 37.442917),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Environment/TRAIN/Locomotive/AudioStreamPlayer3D:playing")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(33.166668, 107.98433, 129.93333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/8/type = "animation"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Environment/Atjaro/Lights/AnimationPlayer")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"clips": PackedStringArray("watchout", "[stop]"),
+"times": PackedFloat32Array(12.7, 27)
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Environment/TRAIN/LocomotiveCam:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(54.433334, 56.051025, 72.81955, 73.88155, 101.3, 106.03333, 106.69041),
+"transitions": PackedFloat32Array(1, 3.732131, 3.732131, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0), Vector3(0.18151425, -3.1415927, 0), Vector3(0.18151425, -3.1415927, 0), Vector3(0, -3.1415925, 0), Vector3(0, -3.1415925, 0), Vector3(1.0157816, -3.1415927, 0), Vector3(0, -3.1415925, 0)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("WorldEnvironment:environment:sky:sky_material:sky_horizon_color")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(56.106922, 72.81955),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.1766454, 0.107065775, 2.4065375e-08, 1), Color(0.51111174, 0.75574887, 0.99999946, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("WorldEnvironment:environment:sky:sky_material:sky_top_color")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(56.106922, 72.81955),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.11526693, 0.14677623, 0.18874761, 1), Color(0.06297354, 0.32833648, 0.67616934, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Environment/TRAIN/LocomotiveCam:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(101.26667, 106, 106.69041),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(30.79184, 8.482302, -18.854038), Vector3(30.792, 25.642, -18.854), Vector3(30.79184, 8.482302, -18.854038)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("BasicCam:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 101.6, 103.833336, 105.4, 106.23333, 107.05482),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(8.51, 8.92, -39.4), Vector3(8.51, 8.92, -39.4), Vector3(30.792, 25.642, -18.854), Vector3(-2273.464, 25.642, -18.854), Vector3(-2273.464, 25.642, -18.854), Vector3(-2273.464, 8.482, -17.414)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("BasicCam:rotation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 101.6, 106.26667, 107.03338),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0), Vector3(0, -3.1415925, 0), Vector3(1.0157816, -3.1415927, 0), Vector3(0, -3.1415927, 0)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Environment/Nyíregyháza:visible")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(105.38281, 106.06876, 113.63326),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Environment/Atjaro:visible")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(6.4781747, 20.612373),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Environment/SlowPart/SlowCam:current")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(118.6),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Environment/TRAIN/LocomotiveCam/MeshInstance3D:surface_material_override/0:albedo_color")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(126.1, 130.13333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_duj6b"]
@@ -151,13 +642,33 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -327.36438, 0, 0)
 mesh = SubResource("PlaneMesh_ny4ty")
 surface_material_override/0 = SubResource("StandardMaterial3D_52h83")
 
-[node name="Environment" type="Node3D" parent="." unique_id=803111642]
-
-[node name="BACKGROUND" type="MeshInstance3D" parent="Environment" unique_id=1214895150]
+[node name="BACKGROUND" type="MeshInstance3D" parent="." unique_id=1214895150]
 transform = Transform3D(1, 0, 0, 0, -0.112041235, 0.9937036, 0, -0.9937036, -0.112041235, -329.12766, 16.437107, 21.402958)
 mesh = SubResource("PlaneMesh_j0n8l")
-skeleton = NodePath("../..")
 surface_material_override/0 = SubResource("StandardMaterial3D_ny4ty")
+
+[node name="BACKGROUND2" type="MeshInstance3D" parent="." unique_id=1867358346]
+transform = Transform3D(1, 0, 0, 0, -0.112041235, 0.9937036, 0, -0.9937036, -0.112041235, -3345.628, 16.437, 21.403)
+mesh = SubResource("PlaneMesh_u3yxn")
+surface_material_override/0 = SubResource("StandardMaterial3D_470ik")
+
+[node name="Environment" type="Node3D" parent="." unique_id=803111642]
+
+[node name="Board" type="CSGBox3D" parent="Environment" unique_id=592051722]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, 31.544697, 2.887909, -14.677272)
+size = Vector3(0.2241211, 6.775818, 0.38293457)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="Environment/Board" unique_id=2099244191]
+transform = Transform3D(1, 0, 0, 0, 2.003047, 0, 0, 0, 1, 0.120532036, 3.26579, 0.039188385)
+size = Vector3(0.12792969, 0.5332031, 4.2348633)
+material = SubResource("StandardMaterial3D_3wy5c")
+
+[node name="Label3D" type="Label3D" parent="Environment/Board/CSGBox3D10" unique_id=193367503]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.06570339, 0, 0)
+modulate = Color(1, 1, 0, 1)
+text = "Záhony"
+font = ExtResource("13_322dn")
+font_size = 68
 
 [node name="BushesAndTrees" type="Node3D" parent="Environment" unique_id=2004642086]
 
@@ -2694,20 +3205,92 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4457445, 11.54699)
 [node name="TracksWothPoles2" parent="Environment/Tracks" unique_id=1655320715 instance=ExtResource("7_tm23t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.44914, 0.4457445, 11.54699)
 
-[node name="TracksWothPoles3" parent="Environment/Tracks" unique_id=1993285374 instance=ExtResource("7_tm23t")]
+[node name="TracksWothPoles8" parent="Environment/Tracks" unique_id=594974268 instance=ExtResource("7_tm23t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -145.38373, 0.4457445, 11.54699)
 
-[node name="TracksWothPoles4" parent="Environment/Tracks" unique_id=325492930 instance=ExtResource("7_tm23t")]
+[node name="TracksWothPoles9" parent="Environment/Tracks" unique_id=2139761488 instance=ExtResource("7_tm23t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -291.98306, 0.4457445, 11.54699)
 
-[node name="TracksWothPoles5" parent="Environment/Tracks" unique_id=1661650258 instance=ExtResource("7_tm23t")]
+[node name="TracksWothPoles10" parent="Environment/Tracks" unique_id=701608192 instance=ExtResource("7_tm23t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -437.49683, 0.4457445, 11.54699)
 
-[node name="TracksWothPoles6" parent="Environment/Tracks" unique_id=837195529 instance=ExtResource("7_tm23t")]
+[node name="TracksWothPoles11" parent="Environment/Tracks" unique_id=1951245568 instance=ExtResource("7_tm23t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -583.28265, 0.4457445, 11.54699)
 
-[node name="TracksWothPoles7" parent="Environment/Tracks" unique_id=589245723 instance=ExtResource("7_tm23t")]
+[node name="TracksWothPoles12" parent="Environment/Tracks" unique_id=1662592254 instance=ExtResource("7_tm23t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -729.66846, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles3" parent="Environment/Tracks" unique_id=1993285374 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1604.4404, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles4" parent="Environment/Tracks" unique_id=325492930 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1751.0398, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles5" parent="Environment/Tracks" unique_id=1661650258 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1896.5536, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles6" parent="Environment/Tracks" unique_id=837195529 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2042.3392, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles7" parent="Environment/Tracks" unique_id=589245723 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2188.725, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles13" parent="Environment/Tracks" unique_id=1601078249 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -876.0011, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles14" parent="Environment/Tracks" unique_id=832953906 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1022.60046, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles15" parent="Environment/Tracks" unique_id=436948739 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1168.1143, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles16" parent="Environment/Tracks" unique_id=964916227 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1313.9, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles17" parent="Environment/Tracks" unique_id=243735336 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1460.2859, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles18" parent="Environment/Tracks" unique_id=2019988002 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2333.6802, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles19" parent="Environment/Tracks" unique_id=150684466 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2480.2793, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles20" parent="Environment/Tracks" unique_id=1520653802 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2625.7932, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles21" parent="Environment/Tracks" unique_id=1290424158 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2771.5789, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles22" parent="Environment/Tracks" unique_id=430408641 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2917.9648, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles23" parent="Environment/Tracks" unique_id=1373390200 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3064.0945, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles24" parent="Environment/Tracks" unique_id=2021572436 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3794.3538, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles25" parent="Environment/Tracks" unique_id=702874791 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3939.8677, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles26" parent="Environment/Tracks" unique_id=1026263784 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4085.6533, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles27" parent="Environment/Tracks" unique_id=350385849 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4232.0396, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles28" parent="Environment/Tracks" unique_id=2095617239 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3210.6936, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles29" parent="Environment/Tracks" unique_id=1286459975 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3356.2075, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles30" parent="Environment/Tracks" unique_id=877073455 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3501.9932, 0.4457445, 11.54699)
+
+[node name="TracksWothPoles31" parent="Environment/Tracks" unique_id=1283481698 instance=ExtResource("7_tm23t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3648.3792, 0.4457445, 11.54699)
 
 [node name="TRAIN" type="Node3D" parent="Environment" unique_id=1550251244]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 286.27887, 0, 0)
@@ -2724,37 +3307,119 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 108.89017, 5.1758094, 11.5007
 [node name="IcTrainOnlyOutside4" parent="Environment/TRAIN" unique_id=1426180275 instance=ExtResource("9_duj6b")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.79773, 5.1758094, 11.50077)
 
+[node name="GPUParticles3D" type="GPUParticles3D" parent="Environment/TRAIN/IcTrainOnlyOutside4" unique_id=283277527]
+transform = Transform3D(0.9999997, 0, 0, 0, 0.9999999, 5.684342e-14, 0, -2.220446e-16, 0.9999997, -16.486511, -4.460703, -1.8471775)
+emitting = false
+lifetime = 0.3
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_u3yxn")
+draw_pass_1 = SubResource("SphereMesh_470ik")
+draw_skin = SubResource("Skin_lnt14")
+
+[node name="GPUParticles3D2" type="GPUParticles3D" parent="Environment/TRAIN/IcTrainOnlyOutside4" unique_id=1972337105]
+transform = Transform3D(0.9999997, 0, 0, 0, 0.9999999, 5.684342e-14, 0, -2.220446e-16, 0.9999997, -10.233612, -4.460703, -1.8471775)
+emitting = false
+lifetime = 0.3
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_u3yxn")
+draw_pass_1 = SubResource("SphereMesh_470ik")
+draw_skin = SubResource("Skin_lnt14")
+
 [node name="Locomotive" parent="Environment/TRAIN" unique_id=813658290 instance=ExtResource("10_qsvue")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 28.507837, 5.438598, 11.566313)
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Environment/TRAIN/Locomotive" unique_id=566359761]
 transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, 0, 0)
 stream = ExtResource("12_yij6d")
-volume_db = 9.0
+volume_db = 6.5
 autoplay = true
 max_distance = 300.0
 
 [node name="LocomotiveCam" type="Camera3D" parent="Environment/TRAIN" unique_id=1765866448]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.79184, 8.482302, -18.854038)
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 30.79184, 8.482302, -18.854038)
 
-[node name="Board" type="CSGBox3D" parent="Environment" unique_id=592051722]
-transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, 31.544697, 2.887909, -14.677272)
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Environment/TRAIN/LocomotiveCam" unique_id=1843797724]
+transform = Transform3D(1, -1.509958e-07, 1.509958e-07, 1.509958e-07, -4.371139e-08, -1, 1.509958e-07, 1, -4.3711367e-08, 0, 0, -0.726)
+mesh = SubResource("PlaneMesh_470ik")
+surface_material_override/0 = SubResource("StandardMaterial3D_lnt14")
+
+[node name="Atjaro" type="Node3D" parent="Environment" unique_id=1514956378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -837.9142, 0, 0)
+visible = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Environment/Atjaro" unique_id=1979411766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6348877, -0.24541092, 0)
+mesh = SubResource("BoxMesh_kv3xr")
+
+[node name="Lights" parent="Environment/Atjaro" unique_id=378297305 instance=ExtResource("15_u3yxn")]
+transform = Transform3D(-1.655, 0, -2.4989805e-07, 0, 1.655, 0, 2.4989805e-07, 0, -1.655, -6.833618, 0, 7.325119)
+
+[node name="AtjaroCam" type="Camera3D" parent="Environment/Atjaro" unique_id=1745803535]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 3.0277605, -45.865963)
+
+[node name="Control" type="Control" parent="Environment/Atjaro/AtjaroCam" unique_id=515562720]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="Environment/Atjaro/AtjaroCam/Control" unique_id=1585317051]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -440.0
+offset_right = 20.0
+offset_bottom = 440.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(950, 1039)
+
+[node name="TextureRect" type="TextureRect" parent="Environment/Atjaro/AtjaroCam/Control/CenterContainer" unique_id=659448359]
+layout_mode = 2
+texture = ExtResource("15_774cy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Environment/Atjaro/AtjaroCam/Control" unique_id=1519932198]
+libraries/ = SubResource("AnimationLibrary_u3yxn")
+
+[node name="Nyíregyháza" type="Node3D" parent="Environment" unique_id=422418026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2253.3254, 0, 0)
+visible = false
+
+[node name="Board2" type="CSGBox3D" parent="Environment/Nyíregyháza" unique_id=1163502109]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, -5.86, 5.602, -3.715)
 size = Vector3(0.2241211, 6.775818, 0.38293457)
 
-[node name="CSGBox3D10" type="CSGBox3D" parent="Environment/Board" unique_id=2099244191]
+[node name="CSGBox3D10" type="CSGBox3D" parent="Environment/Nyíregyháza/Board2" unique_id=1189547006]
 transform = Transform3D(1, 0, 0, 0, 2.003047, 0, 0, 0, 1, 0.120532036, 3.26579, 0.039188385)
 size = Vector3(0.12792969, 0.5332031, 4.2348633)
 material = SubResource("StandardMaterial3D_3wy5c")
 
-[node name="Label3D" type="Label3D" parent="Environment/Board/CSGBox3D10" unique_id=193367503]
+[node name="Label3D" type="Label3D" parent="Environment/Nyíregyháza/Board2/CSGBox3D10" unique_id=764712415]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.06570339, 0, 0)
 modulate = Color(1, 1, 0, 1)
-text = "Záhony"
+text = "Nyíregyháza"
 font = ExtResource("13_322dn")
 font_size = 68
 
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Environment/Nyíregyháza" unique_id=2120177222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.188721, 0.64886475, -0.17929077)
+mesh = SubResource("BoxMesh_w6e6s")
+
+[node name="SlowPart" type="Node3D" parent="Environment" unique_id=1511767050]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3356.448, 5.205, -31.045)
+
+[node name="SlowCam" type="Camera3D" parent="Environment/SlowPart" unique_id=162710751]
+current = true
+
 [node name="BasicCam" type="Camera3D" parent="." unique_id=1441066965]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.51, 8.92, -39.4)
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 8.51, 8.92, -39.4)
 current = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=844230578]
@@ -2768,4 +3433,7 @@ wait_time = 0.5
 one_shot = true
 autostart = true
 
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+
+[editable path="Environment/Atjaro/Lights"]

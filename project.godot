@@ -88,4 +88,5 @@ common/max_physics_steps_per_frame=16
 textures/canvas_textures/default_texture_filter=0
 textures/decals/filter=0
 textures/light_projectors/filter=0
+occlusion_culling/occlusion_rays_per_thread=1024
 occlusion_culling/use_occlusion_culling=true

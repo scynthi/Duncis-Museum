@@ -1,0 +1,177 @@
+[gd_scene format=3 uid="uid://bbcb2xtu8mvrd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nukep"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_nukep")
+top_radius = 0.060546875
+bottom_radius = 0.060546875
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6e6s"]
+albedo_color = Color(0.32915837, 0.3291584, 0.3291584, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5nmbk"]
+material = SubResource("StandardMaterial3D_w6e6s")
+top_radius = 0.09863281
+bottom_radius = 0.09863281
+height = 1.0307617
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kv3xr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5nmbk"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ueust"]
+shading_mode = 0
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_kv3xr"]
+material = SubResource("StandardMaterial3D_ueust")
+radius = 0.15
+height = 0.3
+radial_segments = 16
+rings = 8
+
+[sub_resource type="Animation" id="Animation_rslg2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Lights/MeshInstance3D4:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Lights/MeshInstance3D3:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_k3qhu"]
+resource_name = "watchout"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Lights/MeshInstance3D4:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Lights/MeshInstance3D3:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_u35hn"]
+_data = {
+&"RESET": SubResource("Animation_rslg2"),
+&"watchout": SubResource("Animation_k3qhu")
+}
+
+[node name="Lights" type="Node3D" unique_id=378297305]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2138721792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00064337254, 1.6536549, 0)
+mesh = SubResource("CylinderMesh_kv3xr")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=117705075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0006055832, 0.48461914, 0)
+mesh = SubResource("CylinderMesh_5nmbk")
+
+[node name="Head" type="CSGBox3D" parent="." unique_id=1628635726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.0916119, 0)
+size = Vector3(1, 1, 0.24121094)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Cornerer" type="CSGBox3D" parent="Head" unique_id=2110482425]
+transform = Transform3D(0.79695773, -0.604035, 0, 0.604035, 0.79695773, 0, 0, 0, 1, -0.81241417, -0.31883144, 0)
+operation = 2
+size = Vector3(1, 1.4650879, 1)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Cornerer2" type="CSGBox3D" parent="Head" unique_id=690087053]
+transform = Transform3D(0.69471645, 0.7192837, 0, -0.7192837, 0.69471645, 0, 0, 0, 1, -0.87642235, 0.63533354, 0)
+operation = 2
+size = Vector3(1, 1.4650879, 1)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Cornerer3" type="CSGBox3D" parent="Head" unique_id=885133895]
+transform = Transform3D(-0.79695773, 0.604035, 8.742278e-08, 0.604035, 0.79695773, 0, -6.967226e-08, 5.280642e-08, -1, 0.82596785, -0.31883144, -2.7978888e-09)
+operation = 2
+size = Vector3(1, 1.4650879, 1)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Cornerer4" type="CSGBox3D" parent="Head" unique_id=2125938107]
+transform = Transform3D(-0.69471645, -0.7192837, 8.742278e-08, -0.7192837, 0.69471645, 0, -6.073404e-08, -6.288178e-08, -1, 0.876, 0.63533354, 2.7978837e-09)
+operation = 2
+size = Vector3(1, 1.4650879, 1)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="HeadBlackPart" type="CSGBox3D" parent="." unique_id=1719671275]
+transform = Transform3D(0.885, 0, 0, 0, 0.885, 0, 0, 0, 0.885, 0, 3.0916119, 0.041988373)
+size = Vector3(1, 1, 0.24121094)
+material = SubResource("StandardMaterial3D_5nmbk")
+
+[node name="Cornerer" type="CSGBox3D" parent="HeadBlackPart" unique_id=1057598949]
+transform = Transform3D(0.79695773, -0.604035, 0, 0.604035, 0.79695773, 0, 0, 0, 1, -0.81241417, -0.31883144, 0)
+operation = 2
+size = Vector3(1, 1.4650879, 1)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Cornerer2" type="CSGBox3D" parent="HeadBlackPart" unique_id=1343161203]
+transform = Transform3D(0.69471645, 0.7192837, 0, -0.7192837, 0.69471645, 0, 0, 0, 1, -0.87642235, 0.63533354, 0)
+operation = 2
+size = Vector3(1, 1.4650879, 1)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Cornerer3" type="CSGBox3D" parent="HeadBlackPart" unique_id=131952220]
+transform = Transform3D(-0.79695773, 0.604035, 8.742278e-08, 0.604035, 0.79695773, 0, -6.967226e-08, 5.280642e-08, -1, 0.82596785, -0.31883144, -2.7978888e-09)
+operation = 2
+size = Vector3(1, 1.4650879, 1)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Cornerer4" type="CSGBox3D" parent="HeadBlackPart" unique_id=1421289804]
+transform = Transform3D(-0.69471645, -0.7192837, 8.742278e-08, -0.7192837, 0.69471645, 0, -6.073404e-08, -6.288178e-08, -1, 0.876, 0.63533354, 2.7978837e-09)
+operation = 2
+size = Vector3(1, 1.4650879, 1)
+material = SubResource("StandardMaterial3D_kv3xr")
+
+[node name="Lights" type="Node3D" parent="." unique_id=362436324]
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Lights" unique_id=1136304314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.23762691, 3.233891, 0.08484641)
+mesh = SubResource("SphereMesh_kv3xr")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Lights" unique_id=14754039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.238, 3.234, 0.085)
+mesh = SubResource("SphereMesh_kv3xr")
+skeleton = NodePath("../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1996154942]
+libraries/ = SubResource("AnimationLibrary_u35hn")

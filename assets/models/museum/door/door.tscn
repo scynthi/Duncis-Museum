@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://bkgr62a76csv4"]
+
+[ext_resource type="Texture2D" uid="uid://dlfho1wl71rlk" path="res://assets/textures/custom/door.png" id="1_0j3k5"]
+[ext_resource type="Script" uid="uid://bph84nex8re0j" path="res://assets/models/museum/door/door.gd" id="1_uyeq3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6lsaq"]
+albedo_texture = ExtResource("1_0j3k5")
+uv1_scale = Vector3(-1, -1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kv3xr"]
+size = Vector3(4, 5, 4)
+
+[sub_resource type="Animation" id="Animation_t23ic"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CSGBox3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 2, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_204ay"]
+resource_name = "open"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CSGBox3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2.928172, 1),
+"update": 0,
+"values": [Vector3(0, 2, 0), Vector3(0, 7.5, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_28qun"]
+_data = {
+&"RESET": SubResource("Animation_t23ic"),
+&"open": SubResource("Animation_204ay")
+}
+
+[node name="Door" type="Node3D" unique_id=1263908281]
+script = ExtResource("1_uyeq3")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=508818611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+use_collision = true
+collision_mask = 0
+size = Vector3(4, 5, 0.5)
+material = SubResource("StandardMaterial3D_6lsaq")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=655672946]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1000586866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_kv3xr")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=637551329]
+libraries/ = SubResource("AnimationLibrary_28qun")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]

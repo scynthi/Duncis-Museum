@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://m7gqfs1cyijg" path="res://assets/textures/custom/bark.jpg" id="1_3ix4u"]
 [ext_resource type="Texture2D" uid="uid://dpi445wqg40yu" path="res://assets/textures/custom/leaves.jpg" id="2_1wdfl"]
+[ext_resource type="ArrayOccluder3D" uid="uid://dwv7q1snli8l6" path="res://assets/models/environment/trees/tree2.occ" id="3_1wdfl"]
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_kv3xr"]
 top_radius = 0.12060547
@@ -70,3 +71,6 @@ transform = Transform3D(0.43518293, 0, 0, 0, 0.42322183, 0, 0, 0, 0.41353816, -0
 mesh = SubResource("SphereMesh_kv3xr")
 skeleton = NodePath("../..")
 surface_material_override/0 = SubResource("StandardMaterial3D_nukep")
+
+[node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=627127527]
+occluder = ExtResource("3_1wdfl")

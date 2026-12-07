@@ -1,0 +1,239 @@
+[gd_scene format=3 uid="uid://stfjmin7luid"]
+
+[ext_resource type="Texture2D" uid="uid://c0usny6nr2rs" path="res://assets/textures/custom/ground.jpg" id="1_wnmbi"]
+[ext_resource type="Texture2D" uid="uid://b7ka3mvhpk34b" path="res://assets/textures/custom/forest_clean.png" id="2_f40am"]
+[ext_resource type="PackedScene" uid="uid://xetso1o500ff" path="res://assets/models/trains/ic_train/ic_car.tscn" id="3_wnmbi"]
+[ext_resource type="Texture2D" uid="uid://qxsf6ku83o64" path="res://assets/textures/custom/logo.png" id="4_1wcop"]
+[ext_resource type="AudioStream" uid="uid://bmpafr321y4gn" path="res://assets/sounds/music/outro.mp3" id="4_f40am"]
+[ext_resource type="FontFile" uid="uid://7htxca65mquu" path="res://assets/ui_assets/fonts/vcr_osd_mono.ttf" id="5_dlm0n"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1wcop"]
+sky_top_color = Color(0.06297354, 0.32833648, 0.67616934, 1)
+sky_horizon_color = Color(0.51111174, 0.75574887, 0.99999946, 1)
+sky_curve = 0.6211586
+ground_bottom_color = Color(0, 0, 0, 1)
+ground_horizon_color = Color(0.50980395, 0.75686276, 1, 1)
+
+[sub_resource type="Sky" id="Sky_841aa"]
+sky_material = SubResource("ProceduralSkyMaterial_1wcop")
+
+[sub_resource type="Environment" id="Environment_dlm0n"]
+background_mode = 2
+sky = SubResource("Sky_841aa")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_1rwns"]
+size = Vector2(1000, 50)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vqgdb"]
+albedo_texture = ExtResource("1_wnmbi")
+uv1_scale = Vector3(100, 10, 100)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_4o5yn"]
+size = Vector2(1000, 30)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_776sg"]
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("2_f40am")
+uv1_scale = Vector3(27.14, -1, 1)
+uv1_offset = Vector3(0.165, 0, 0)
+
+[sub_resource type="Animation" id="Animation_f40am"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("IcCar:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(475.83228, 2.5795465, 52.024128)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("IcCar/Camera3D/Control/CenterContainer:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 1000)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("IcCar/Camera3D/Control/ColorRect:color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_wnmbi"]
+resource_name = "ending"
+length = 59.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("IcCar:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 59),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(475.83228, 2.5795465, 52.024128), Vector3(-474.34457, 2.5795465, 52.024128)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("IcCar/Camera3D/Control/CenterContainer:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 39, 58.88398),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 1000), Vector2(0, 1000), Vector2(0, -1000)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("IcCar/Camera3D/Control/ColorRect:color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 55.78482, 59),
+"transitions": PackedFloat32Array(1, 1, 4.141059),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("AudioStreamPlayer:playing")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(59),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_f40am"]
+_data = {
+&"RESET": SubResource("Animation_f40am"),
+&"ending": SubResource("Animation_wnmbi")
+}
+
+[node name="Node3D" type="Node3D" unique_id=1135687127]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1588808862]
+environment = SubResource("Environment_dlm0n")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1620640497]
+transform = Transform3D(1, 0, 0, 0, 0.17165339, 0.98515743, 0, -0.98515743, 0.17165339, 0, 0, 0)
+light_color = Color(0.7792914, 0.7792914, 0.7792913, 1)
+shadow_enabled = true
+directional_shadow_max_distance = 1.0
+
+[node name="Ground" type="MeshInstance3D" parent="." unique_id=695215085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 57.966827)
+mesh = SubResource("PlaneMesh_1rwns")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_vqgdb")
+
+[node name="Forest" type="Node3D" parent="." unique_id=2079807197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 388.93)
+
+[node name="BACKGROUND" type="MeshInstance3D" parent="Forest" unique_id=1964640530]
+transform = Transform3D(1, 0, 0, 0, -0.112041235, 0.9937036, 0, -0.9937036, -0.112041235, 0, 14.019333, -355.78235)
+mesh = SubResource("PlaneMesh_4o5yn")
+surface_material_override/0 = SubResource("StandardMaterial3D_776sg")
+
+[node name="BACKGROUND2" type="MeshInstance3D" parent="Forest" unique_id=144390386]
+transform = Transform3D(1, 0, 0, 0, -0.112041235, 0.9937036, 0, -0.9937036, -0.112041235, 0, 14.019333, -309.5711)
+mesh = SubResource("PlaneMesh_4o5yn")
+surface_material_override/0 = SubResource("StandardMaterial3D_776sg")
+
+[node name="IcCar" parent="." unique_id=1925078070 instance=ExtResource("3_wnmbi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 475.83228, 2.5795465, 52.024128)
+
+[node name="Camera3D" type="Camera3D" parent="IcCar" unique_id=1895798361]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, 10.782318, 2.1988487, 2.111435)
+
+[node name="Control" type="Control" parent="IcCar/Camera3D" unique_id=1857850078]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="IcCar/Camera3D/Control" unique_id=1331271476]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="CenterContainer" type="CenterContainer" parent="IcCar/Camera3D/Control" unique_id=162132334]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1000.0
+offset_bottom = 1000.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="IcCar/Camera3D/Control/CenterContainer" unique_id=868984321]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="IcCar/Camera3D/Control/CenterContainer/VBoxContainer" unique_id=2101429773]
+layout_mode = 2
+texture = ExtResource("4_1wcop")
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="IcCar/Camera3D/Control/CenterContainer/VBoxContainer" unique_id=662076903]
+layout_mode = 2
+theme_override_constants/outline_size = 9
+theme_override_fonts/font = ExtResource("5_dlm0n")
+theme_override_font_sizes/font_size = 35
+text = "
+
+A szakmai angol project
+
+Brought to you by Dániel Kovács
+
+
+Most of the assets were stolen from the internet
+
+Includes real life experiences
+
+Never trust in MÁV
+
+
+
+I hope you enjoyed this wondeful presentation!"
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1887309912]
+stream = ExtResource("4_f40am")
+volume_db = -3.0
+autoplay = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1706806051]
+libraries/ = SubResource("AnimationLibrary_f40am")
+autoplay = &"ending"

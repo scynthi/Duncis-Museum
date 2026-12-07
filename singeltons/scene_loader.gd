@@ -3,14 +3,15 @@ class_name SceneLoader extends Node
 const default_map_folder : String = "res://trenchbroom/maps/"
 const default_ui_scene_folder : String = "res://ui/"
 
-enum map_list { default_map, intro1, intro2 }
+enum map_list { intro1, intro2, museum, outro }
 var _map_dict : Dictionary[int, String] = {
-	map_list.default_map: default_map_folder+"default_map.tscn",
 	map_list.intro1: default_map_folder+"intro.tscn",
-	map_list.intro2: default_map_folder+"intro_2.tscn"
+	map_list.intro2: default_map_folder+"intro_2.tscn",
+	map_list.museum: default_map_folder+"museum.tscn",
+	map_list.outro: default_map_folder+"outro.tscn",
 }
 
-enum ui_scenes {loading_screen, death_screen }
+enum ui_scenes { loading_screen, death_screen }
 var _ui_scenes_dict : Dictionary[int, String] = {
 	ui_scenes.loading_screen: default_ui_scene_folder+"loading_screen/loading_screen.tscn",
 	ui_scenes.death_screen: default_ui_scene_folder+"death_screen/death_screen.tscn"

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnbf1hqful43a"
+path="res://.godot/imported/chapms elysees edited.mp3-eca6b63e364b7b9ddea2ec9d1a5bc8b3.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/music/chapms elysees edited.mp3"
+dest_files=["res://.godot/imported/chapms elysees edited.mp3-eca6b63e364b7b9ddea2ec9d1a5bc8b3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b8kgk6ed7aw04"
+path="res://.godot/imported/Charlie's Inferno Jazz.mp3-812fc28428e8db529cf91399ab9c5907.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/music/Charlie's Inferno Jazz.mp3"
+dest_files=["res://.godot/imported/Charlie's Inferno Jazz.mp3-812fc28428e8db529cf91399ab9c5907.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
